@@ -1,0 +1,27 @@
+source_type: official_jhep
+source_priority: 1
+primary_source_url: https://jhep.sissa.it/jhep/help/JHEP/TeXclass/DOCS/JHEP-author-manual.pdf
+secondary_source_url: https://jhep.sissa.it/jhep/help/JHEP/JHEP_author.jsp
+local_primary_raw_path: resources/raw/official_jhep/JHEP-author-manual.pdf
+local_secondary_raw_path: resources/raw/official_jhep/JHEP_author.jsp.html
+accessed_on: 2026-05-16
+rules:
+  - id: JHEP-REF-001
+    rule: Use the sequential numerical reference system in the text.
+    source: JHEP author guidelines family and official style manual
+    status: mandatory
+    what_to_check:
+      - author-year or other non-numeric in-text citation formats
+    violation_output:
+      - classify as hard_rule
+      - identify noncompliant citation format
+  - id: JHEP-REF-002
+    rule: References should be complete enough for source identification and should not be decorative.
+    source: official bibliography guidance plus project interpretation for evaluator behavior
+    status: recommended
+    what_to_check:
+      - incomplete bibliographic metadata
+      - citations listed with no visible argumentative function
+    violation_output:
+      - classify as style_or_language when formatting only
+      - classify as logic_or_support when support function is missing

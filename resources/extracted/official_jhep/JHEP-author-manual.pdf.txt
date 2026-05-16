@@ -1,0 +1,481 @@
+[page 1]
+Prepared for submission to JHEP
+JHEP: LATEX author’s manual
+JHEP Editorial Oﬃce
+SISSA Medialab s.r.l.,
+via Bonomea 265, 34136 Trieste Italy
+E-mail: jhep-eo@jhep.sissa.it
+Abstract: This document provides instructions for using thejheppub.sty LATEX package
+along with some stylistic conventions. For a brief example that can be used as a template/
+boilerpate please see the ﬁle example.tar.gz available in the documentation archive.
+
+[page 2]
+Contents
+1 The JHEP style packagejheppub.sty 1
+2 Title page 1
+2.1 Title 1
+2.2 Authors and aﬃliations 1
+2.3 E-mails 3
+2.4 Abstract 3
+2.5 Keywords 3
+2.6 ArXiv number 3
+2.7 Additional information in the title page 3
+3 Table of contents 4
+4 Body of the paper 4
+4.1 General conventions 4
+4.2 Mathematics 6
+4.3 Tables and ﬁgures 6
+5 Bibliography 7
+1 The JHEP style package jheppub.sty
+jheppub.sty is a LATEX package that is designed to help authors produce preprints in a
+form suitable for submission to JHEP.
+This package should be used with thearticle documentclass and 11pt,a4paper op-
+tions:
+\documentclass[11pt,a4paper]{article}
+\usepackage{jheppub}
+Some useful packages are already included in jheppub.sty: hyperref, color, natbib
+(options: numbers, sort&compress), amsmath, amssymb, epsﬁg, graphicx.
+2 Title page
+The title page is created by the command\maketitle and can accommodate many details
+that are collected by speciﬁc macros (see ﬁgure 1).
+The following sections explain the macros that may be used.
+– 1 –
+
+[page 3]
+Prepared for submission to JCAP
+An example title
+where x = 1
+First Author, a Second Author a,b,1 and
+Third Author a,c
+aInstitution,
+Street number, City, Country
+bDepartment, University,
+Street number, City, Country
+cAnother University,
+Street number, City, Country
+E-mail:
+author@inst.edu, buthor@univ.country,
+cuthor@another.univ.country
+Abstract. Text, text math, math text, text. Text, text
+math, math text, text...
+Keywords: keyword one, keyword two
+ArXiv ePrint: 1234.5678
+1On leave from XXX.
+\title{An example title where \boldmath $x=1$}
+\author[a]{First Author,}
+\author[a,b,1]{Second Author%
+\note{On leave from XXX.}}
+\author[a,c]{and Third Author}
+\affiliation[a]{Institution,\\
+Street number, City, Country}
+\affiliation[b]{Department, University,\\
+Street number, City, Country}
+\affiliation[c]{Another University,\\
+Street number, City, Country}
+\emailAdd{author@inst.edu}
+\emailAdd{buthor@univ.country}
+\emailAdd{cuthor@another.univ.country}
+\abstract{Text, text $math$, $math$ text, text.
+Text, text $math$, $math$ text, text... }
+\keywords{keyword one, keyword two}
+\arxivnumber{1234.5678}
+\begin{document}
+\maketitle
+Figure 1. An example of the JHEP title page with the most common information (left), and the
+corresponding source code (right).
+2.1 Title
+The title of your paper can be speciﬁed using the macro\title{...}.
+If it contains any mathematics, then the command\boldmath should be placed inside
+the argument of the title.
+Only the ﬁrst letter, acronyms and a persons’ name are capitalized. Also, the full stop
+is not needed at the end of the title, unless it is followed by “Part 1” or “Part 2” (e.g. “An
+example title. Part 1”).
+2.2 Authors and aﬃliations
+All authors should appear on the title page together with their aﬃliation(s).
+Authors and aﬃliations can be speciﬁed using the macros \author[]{...} and
+\affiliation[]{...}, one for each author/aﬃliation (see the example of ﬁgure 1).
+– 2 –
+
+[page 4]
+Theauthornameisspeciﬁedwithinthecurlybrackets, whilethepurposeoftheoptional
+argument is to link authors and aﬃliations:
+First Author, a Second Author a,b and Third Author b
+aInstitution,
+Street number, City, Country
+bDepartment, University,
+Street number, City, Country
+\author[a]{First Author,}
+\author[a,b]{Second Author}
+\author[b]{and Third Author}
+\affiliation[a]{Institution,\\
+Street number, City, Country}
+\affiliation[b]{Department, University,\\
+Street number, City, Country}
+When all the authors share the same aﬃliation(s), there is no need to identify them
+with letters:
+First Author, Second Author and Third Author
+Institution,
+Street number, City, Country
+Department, University,
+Street number, City, Country
+\author{First Author,}
+\author{Second Author}
+\author{and Third Author}
+\affiliation{Institution,\\
+Street number, City, Country}
+\affiliation{Department, University,\\
+Street number, City, Country}
+Footnote for the author.The macro\note{...} can be used inside\author to specify
+a footnote for that author. Its numerical identiﬁcation has to be manually speciﬁed inside
+the square brackets of all the authors sharing that note.
+First Author, a,1 Second Author a,b,1 and Third Author b
+aInstitution,
+Street number, City, Country
+bDepartment, University,
+Street number, City, Country
+...
+1Note shared by two authors.
+\author[a,1]{First Author,%
+\note{Note shared by two authors.}}
+\author[a,b,1]{Second Author}
+\author[b]{and Third Author}
+\affiliation[a]{Institution,\\
+Street number, City, Country}
+\affiliation[b]{Department, University,\\
+Street number, City, Country}
+2.3 E-mails
+All authors usually appear on the ﬁrst page with their email address.
+Each email address can be speciﬁed using the macro \emailAdd{...}. If the
+email address contains an underscore, then it needs to be escaped with a backslash
+(\emailAdd{name\_surname@domain.com}).
+2.4 Abstract
+The abstract of the paper can be speciﬁed inside the macro\abstract{...}.
+2.5 Keywords
+The keywords of you paper can be speciﬁed inside the macro\keywords{...}.
+Please note that the keywords that will appear on the published paper are those that
+you choose during submission, not necessarily the one you provide in the tex source.
+– 3 –
+
+[page 5]
+2.6 ArXiv number
+You can provide the arXiv identiﬁcation number of your paper by using the macro
+\arxivnumber{...}.
+2.7 Additional information in the title page
+The following additional information can be speciﬁed in the title page:
+Subheader. Ifyourarticleisaninvitedreview, youcanspecifythetypeofyourmanuscript
+as a subtitle using the macro\subheader{...}.
+Prepared for submission to JCAP
+REWIEW
+An example title
+First Author, Second Author and Third Author
+Institution,
+Street number, City, Country
+Department, University,
+Street number, City, Country
+E-mail:
+author@institution.edu, buthor@university.country,
+cuthor@another.university.country
+Abstract. Text, text math, math text, text. Text, text math, math text, text. Text, text
+math, math text, text. Text, text math, math text, text. Text, text math, math text, text.
+Text, text math, math text, text.
+Text, text math, math text, text. Text, text math, math text, text. Text, text math,
+math text, text. Text, text math, math text, text. Text, text math, math text, text. Text,
+text math, math text, text. Text, text math, math text, text. Text, text math, math text,
+text. Text, text math, math text, text. Text, text math, math text, text. Text, text math,
+math text, text. Text, text math, math text, text. Text, text math, math text, text. Text,
+text math, math text, text. Text, text math, math text, text. Text, text math, math text,
+text. Text, text math, math text, text. Text, text math, math text, text. Text, text math,
+math text, text. Text, text math, math text, text. Text, text math, math text, text. Text,
+text math, math text, text. Text, text math, math text, text. Text, text math, math text,
+text.
+Text, text math, math text, text. Text, text math, math text, text. Text, text math,
+math text, text. Text, text math, math text, text. Text, text math, math text, text. Text,
+text math, math text, text. Text, text math, math text, text. Text, text math, math text,
+text. Text, text math, math text, text. Text, text math, math text, text. Text, text math,
+math text, text. Text, text math, math text, text.
+Text, text math, math text, text. Text, text math, math text, text. Text, text math,
+math text, text. Text, text math, math text, text. Text, text math, math text, text. Text,
+text math, math text, text. Text, text math, math text, text. Text, text math, math text,
+text. Text, text math, math text, text. Text, text math, math text, text. Text, text math,
+math text, text. Text, text math, math text, text.
+Keywords: keyword one, keyword two
+ArXiv ePrint: 1234.5678
+\subheader{Review}
+\title{An example title}
+Collaboration. If the authors are part of a collaboration, the name of the collaboration
+can be speciﬁed in the macro\collaboration{...}.
+Prepared for submission to JCAP
+An example title
+Collaboration name
+First Author, Second Author and Third Author
+Institution,
+Street number, City, Country
+Department, University,
+Street number, City, Country
+E-mail:
+author@institution.edu, buthor@university.country,
+cuthor@another.university.country
+Abstract. Text, text math, math text, text. Text, text math, math text, text. Text, text
+math, math text, text. Text, text math, math text, text. Text, text math, math text, text.
+Text, text math, math text, text. Text, text math, math text, text. Text, text math, math
+text, text. Text, text math, math text, text. Text, text math, math text, text. Text, text
+math, math text, text. Text, text math, math text, text. Text, text math, math text, text.
+Text, text math, math text, text. Text, text math, math text, text. Text, text math, math
+text, text. Text, text math, math text, text. Text, text math, math text, text. Text, text
+math, math text, text. Text, text math, math text, text. Text, text math, math text, text.
+Text, text math, math text, text. Text, text math, math text, text. Text, text math, math
+text, text. Text, text math, math text, text. Text, text math, math text, text. Text, text
+math, math text, text. Text, text math, math text, text. Text, text math, math text, text.
+Text, text math, math text, text. Text, text math, math text, text. Text, text math, math
+text, text. Text, text math, math text, text. Text, text math, math text, text. Text, text
+math, math text, text. Text, text math, math text, text. Text, text math, math text, text.
+Text, text math, math text, text. Text, text math, math text, text. Text, text math, math
+text, text. Text, text math, math text, text. Text, text math, math text, text.
+Text, text math, math text, text. Text, text math, math text, text. Text, text math,
+math text, text. Text, text math, math text, text. Text, text math, math text, text. Text,
+text math, math text, text. Text, text math, math text, text. Text, text math, math text,
+text. Text, text math, math text, text. Text, text math, math text, text. Text, text math,
+math text, text. Text, text math, math text, text.
+Text, text math, math text, text. Text, text math, math text, text. Text, text math,
+math text, text. Text, text math, math text, text. Text, text math, math text, text. Text,
+text math, math text, text.
+Keywords: keyword one, keyword two
+ArXiv ePrint: 1234.5678
+\title{An example title}
+\collaboration{Collaboration name}
+\author{First Author,}
+\author{Second Author}
+\author{and Third Author}
+If your collaboration has a logo, you can specify its image ﬁle in the macro
+\collaborationImg{...}.
+Prepared for submission to JCAP
+An example title
+First Author, Second Author and Third Author
+Institution,
+Street number, City, Country
+Department, University,
+Street number, City, Country
+E-mail:
+author@institution.edu, buthor@university.country,
+cuthor@another.university.country
+Abstract. Text, text math, math text, text. Text, text math, math text, text. Text, text
+math, math text, text. Text, text math, math text, text. Text, text math, math text, text.
+Text, text math, math text, text. Text, text math, math text, text. Text, text math, math
+text, text. Text, text math, math text, text. Text, text math, math text, text. Text, text
+math, math text, text. Text, text math, math text, text. Text, text math, math text, text.
+Text, text math, math text, text. Text, text math, math text, text. Text, text math, math
+text, text. Text, text math, math text, text. Text, text math, math text, text. Text, text
+math, math text, text. Text, text math, math text, text. Text, text math, math text, text.
+Text, text math, math text, text. Text, text math, math text, text. Text, text math, math
+text, text. Text, text math, math text, text. Text, text math, math text, text. Text, text
+math, math text, text. Text, text math, math text, text. Text, text math, math text, text.
+Text, text math, math text, text. Text, text math, math text, text. Text, text math, math
+text, text. Text, text math, math text, text. Text, text math, math text, text. Text, text
+math, math text, text. Text, text math, math text, text. Text, text math, math text, text.
+Text, text math, math text, text. Text, text math, math text, text. Text, text math, math
+text, text. Text, text math, math text, text. Text, text math, math text, text.
+Text, text math, math text, text. Text, text math, math text, text. Text, text math,
+math text, text. Text, text math, math text, text. Text, text math, math text, text. Text,
+text math, math text, text. Text, text math, math text, text. Text, text math, math text,
+text. Text, text math, math text, text. Text, text math, math text, text. Text, text math,
+math text, text. Text, text math, math text, text.
+Text, text math, math text, text. Text, text math, math text, text. Text, text math,
+math text, text. Text, text math, math text, text. Text, text math, math text, text. Text,
+text math, math text, text.
+Keywords: keyword one, keyword two
+ArXiv ePrint: 1234.5678
+\title{An example title}
+\collaborationImg{\includegraphics{Logo.eps}}
+\author{First Author,}
+\author{Second Author}
+\author{and Third Author}
+Dedication. If you want to dedicate your paper, the macro\dedicated{...} will place
+the dedication in the bottom right part of the title page.
+Keywords: keyword one, keyword two
+ArXiv ePrint: 1234.5678
+Dedicated to. . .
+. . . if you want.
+\dedicated{Dedicated to\ldots \\
+\ldots if you want.}
+– 4 –
+
+[page 6]
+3 Table of contents
+The table of contents is generated by the command\maketitle and placed after the ti-
+tle page.
+You can suppress the table of contents with the command\notoc in the document
+preamble (i.e. before\begin{document}).
+If you don’t want the table of contents to start on a new page, use the command
+\toccontinuoustrue.1
+4 Body of the paper
+4.1 General conventions
+The command \flushbottom is used immediately after\maketitle to make the text ﬁll
+the height of the page.
+Sections and non-numbered sections. The text of a manuscript is usually di-
+vided into sections using the standard sectioning macros. Titled paragraphs (e.g.
+\paragraph{Title for the paragraph.} ) are preferred over non-numbered sections.
+Usually only the ﬁrst letter, acronyms and a persons’ name are capitalized in the sec-
+tion title.
+Parenthesis and capitals. Parentheses in the text should always be round (like this),
+and should not contain extra spaces: [ this is wrong ].
+Capitals should be used only after full stops and not after colon, semicolon or parenthesis.
+Dashes. There are four types of dashes.
+1. The minus sign (−2) (LATEX: $-$).
+2. The hyphen connecting compounds (Kaluza-Klein, type-II) (LATEX: -).
+3. The en-dash describes a range (september 1–10, 1999) (LATEX: --).
+4. The em-dash — used for clauses — should be surrounded by spaces (LATEX: ---).
+Emphasized text. Word or sentences within the text should preferably be emphasized
+using \emph{}. The use ofboldface is discouraged.
+Abbreviations. Figures, tables, appendices and sections are not abbreviated. Equations
+and references may be abbreviated as: “eq. (eqs.)”, “ref. (refs.)”.
+Latin abbreviations (“et al.”, “e.g.”, “i.e.”, ...) should be written without emphasis (i.e. in
+roman characters).
+The following should be avoided: ﬁg.(2), sec(II), appendix (A),et.al., e.g., eqn. 1.2.
+The following are correct: ﬁgure 2, section 2, appendix A, et al., e.g., eq. (1.2).
+1If you need more space before the table of contents when using this command, you can use
+\renewcommand{\beforetookhook}{\bigskip\bigskip}.
+– 5 –
+
+[page 7]
+Footnotes. Footnotes should always placed after the punctuation mark.2
+They should begin with a capital letter and end with a full stop.
+Acknowledgments. The command \acknowledgments starts a new non-numbered sec-
+tion where the acknowledgments can be placed. It usually resides before the bibliography,
+or at the end of the introduction.
+Appendices. Appendices should have a proper title diﬀerent from “Appendix A, B...”.
+Tostarttheappendices’section, thecommand \appendixwillsetthecorrectalphabetic
+numbering for sections and equations.
+other text.
+A First appendix
+A.1 Subsection
+Text text text text text.
+B Second appendix
+Text text text text text.
+other text.
+\appendix
+\section{First appendix}
+\subsection{Subsection}
+Text text text text text.
+\section{Second appendix}
+Text text text text text.
+Cross referencing. To easily reference sections, ﬁgures, tables, etc. throughout your
+paper, please use the commands\label{marker} and \ref{marker}. Labeled equations
+can also be cited using the command\eqref{marker}.
+4.2 Mathematics
+Equations are numbered consecutively in the manuscript according to the section: (1.1),
+(1.2), ..., (A.1), (A.2), ...
+Some conventions are adopted:
+• Parenthesis surrounding fractions should be big enough for their contents
+µj
+B =
+( 1
+Q
+)
+wj
+αηα
+B,
+• Multiple equations should be aligned on the equal signs when possible (or on>,≥,
+∼,↔, etc.)
+µj
+B = 1
+Qwj
+αηα
+B,
+¯wα
+j ¯µB
+j = 1
+Q ¯ηB
+α .
+2Like this.
+– 6 –
+
+[page 8]
+The same alignment rule holds for equations continued on multiple lines,
+J = 1
+2Pγπ
+[
+γ(γ2 + 1)
+{
+(α2 +β2)2− 2(α2−β2) + 1
+}]
+×
+×
+{
+(α +β)
+{
+(α2 +β2)2 + 2γ2(α2−β2) +γ4}
++
++ d
+[{
+(α2 +β2)2− 2(α2−β2) +γ4}
++ γ2 + 1
+α2 +β2 (3α2−β2− 1)
+]}
+≥ 0.
+• Punctuation at the end of the equation should be consistent with the text following.
+• If the equation lies on multiple lines, the equation number should appear on the last
+line or in the middle of the block (if possible).
+• If two or more equations are short, they can also be written on a single line, separated
+by \quad or \qquad. For example:
+µj
+B = 1
+Qwj
+αηα
+B, ¯µB
+j = 1
+Q ¯ηB
+α ¯wα
+j .
+4.3 Tables and ﬁgures
+Tables and ﬁgures are numbered consecutively throughout the article. They always need a
+caption describing their contents which should be placed below each ﬁgure/table.
+All ﬁgures and tables should be referenced in the text and should be placed at the
+top of the page where they are ﬁrst cited or in subsequent pages (not between paragraphs
+within the text). A collection of tables or ﬁgures at the end of the paper should be avoided
+insofar as possible.
+Resolution of raster images should be between 150 and 250 dpi.3 Vector images con-
+taining fonts should have the fonts embedded in the ﬁles. Transparency layers should be
+removed.
+If you include pictures or other material that has already been published elsewhere,
+please obtain permission from the copyright owner(s) before incorporating it in your article.
+5 Bibliography
+JHEP uses the standard number-only system for references in the text with the enhance-
+ments given by natbib’s sort&compress option. References in the bibliography should ap-
+pear in the order that they are cited in the text.
+Some important rules:
+• Every work should appear only once in the reference list.
+3Should your ﬁgures not meet the minimum requirement upon acceptance of your paper, you will be
+asked for higher resolution ﬁgures during the typesetting stage.
+– 7 –
+
+[page 9]
+• It is not allowed to have multiple citations for the same article. Also self-citations are
+not permitted (a reference to the paper in its own bibliography).
+• Each item of the bibliography should cite one work only. Phrases introducing
+cited work (e.g. “See for example”) should not be included within the reference
+but may be used as part of the text introducing the citation (“See for example
+[1,2,5,6]”).4
+References. The information provided for each reference should be as complete as pos-
+sible.
+articles: author(s), title, journal name, volume, year, page number, arXiv-number. Addi-
+tional information (erratum, addendum) can be speciﬁed too. For example:
+M. Anselmino, A. Efremov and E. Leader,The theory and phenomenology of
+polarized deep inelastic scattering, Phys. Rept. 261 (1995) 1 [Erratum ibid 281
+(1997) 399] [hep-ph/9501369].
+books: author(s), title, publisher and year. For example:
+R. Penrose and W. Rindler,Spinors and Space-time, Vol. 2: Spinor and twistor
+methods in space-time geometry, Cambridge University Press, Cambridge U.K.
+(1986), pg. 501.
+technical report/note: author(s), title, report number. For example:
+CMS collaboration,Technical Design Report Vol. 1, CERN-LHCC-2006-001.
+proceeding/talk: author(s), title, conference information, year. For example:
+HERMES collaboration, F. Ellinghaus,DVCS at HERMES: Recent Results, in
+Proceedings of the Workshop on Exclusive Reactions at High Momentum
+Transfer, Jeﬀerson Lab, Newport News, U.S.A., May 2007.
+data set/softwareauthor(s), title, repository, DOI, year. Please note that not all info
+are mandatory. For example:
+K. Marzouk, A. Maraio and D. Seery,Supporting dataset for "Non-Gaussianity
+in D3-brane inﬂation", arXiv:2105.0363710.5281/zenodo.4742082.
+4Should your bibliography not meet this requirement upon acceptance of your paper, it will be corrected
+during the typesetting stage, which might lead to a longer proofreading stage.
+– 8 –

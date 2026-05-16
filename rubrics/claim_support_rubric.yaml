@@ -1,0 +1,40 @@
+rubric_name: claim_support
+version: 0.1.0
+purpose: Check whether manuscript claims are adequately supported before style is assessed.
+severity_scale:
+  - critical
+  - major
+  - moderate
+  - minor
+dimensions:
+  - id: support_presence
+    question: Is the claim supported by equations, figures, tables, numerical results, citations, or explicit reasoning visible in the manuscript?
+    fail_signals:
+      - claim appears stronger than visible evidence
+      - no local pointer to supporting equation, figure, table, or citation
+      - conclusion is asserted without argumentative bridge
+  - id: support_specificity
+    question: Is the support specific enough for the exact scope of the claim?
+    fail_signals:
+      - broad claim backed only by special-case result
+      - qualitative claim backed only by suggestive wording
+      - comparison claim lacks explicit comparison object
+  - id: scope_control
+    question: Are assumptions, approximations, parameter regimes, and validity limits stated when needed?
+    fail_signals:
+      - missing approximation statement
+      - regime of validity implicit but not stated
+      - result presented as general when only conditional
+  - id: citation_function
+    question: Do citations play a real support role rather than decorative name-dropping?
+    fail_signals:
+      - citation present but relation to claim is unclear
+      - prior work invoked without stating what it supports
+output_requirements:
+  must_report:
+    - location
+    - claim_text_or_summary
+    - gap_type
+    - why_gap_matters
+    - minimum_missing_support
+    - human_review_required

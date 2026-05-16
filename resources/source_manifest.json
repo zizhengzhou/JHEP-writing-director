@@ -1,0 +1,115 @@
+[
+  {
+    "category": "official_jhep",
+    "url": "https://jhep.sissa.it/jhep/help/JHEP/JHEP_author.jsp",
+    "raw_path": "resources/raw/official_jhep/JHEP_author.jsp.html",
+    "sha256": "cc9a07b427d79379cc9d25db08a7ebf9107a1c0fd6056cc04b7d9f36830f68d6",
+    "size_bytes": 50558,
+    "status": "ok",
+    "extracted_text_path": "resources/extracted/official_jhep/JHEP_author.jsp.html.txt"
+  },
+  {
+    "category": "official_jhep",
+    "url": "https://jhep.sissa.it/jhep/help/JHEP_TeXclass.jsp",
+    "raw_path": "resources/raw/official_jhep/JHEP_TeXclass.jsp.html",
+    "sha256": "5009fc4b286b3e54e31371377afa14b828335834648c20c65e993992e446f788",
+    "size_bytes": 3255,
+    "status": "ok",
+    "extracted_text_path": "resources/extracted/official_jhep/JHEP_TeXclass.jsp.html.txt"
+  },
+  {
+    "category": "official_jhep",
+    "url": "https://jhep.sissa.it/jhep/help/helpLoader.jsp?pgType=submissionFAQ",
+    "raw_path": "resources/raw/official_jhep/submissionFAQ.html",
+    "sha256": "eba03900e7e8307748da3baab55b48553611c8720c971f81efa6715f6cfd9c44",
+    "size_bytes": 50859,
+    "status": "ok",
+    "extracted_text_path": "resources/extracted/official_jhep/submissionFAQ.html.txt"
+  },
+  {
+    "category": "official_jhep",
+    "url": "https://jhep.sissa.it/jhep/help/keywordsList.jsp",
+    "raw_path": "resources/raw/official_jhep/keywordsList.jsp.html",
+    "sha256": "7f04961fc1a1513d11e2d00b4b0f72cc60f358fa561b60afabf79aad5daf8d19",
+    "size_bytes": 17934,
+    "status": "ok",
+    "extracted_text_path": "resources/extracted/official_jhep/keywordsList.jsp.html.txt"
+  },
+  {
+    "category": "official_jhep",
+    "url": "https://jhep.sissa.it/jhep/help/JHEP/TeXclass/DOCS/JHEP-author-manual.pdf",
+    "raw_path": "resources/raw/official_jhep/JHEP-author-manual.pdf",
+    "sha256": "aaa1e3757bf40e5feb3ea82758011cc371b6267f10bdab00ec45eccd5386e1d2",
+    "size_bytes": 609301,
+    "status": "ok",
+    "extracted_text_path": "resources/extracted/official_jhep/JHEP-author-manual.pdf.txt"
+  },
+  {
+    "category": "official_jhep",
+    "url": "https://jhep.sissa.it/jhep/help/JHEP/TeXclass/DOCS/jheppub.sty",
+    "raw_path": "resources/raw/official_jhep/jheppub.sty",
+    "sha256": "478c47bf3d831b723766104b4c506de19f04bf5ede537cc25aeda9f3f5ade2a0",
+    "size_bytes": 11812,
+    "status": "ok"
+  },
+  {
+    "category": "official_jhep",
+    "url": "https://jhep.sissa.it/jhep/help/JHEP/TeXclass/DOCS/JHEP.bst",
+    "raw_path": "resources/raw/official_jhep/JHEP.bst",
+    "sha256": "7d94537265ba1185f58d85b052d92bac855a0740ddddbcdbe338621cc4649f4a",
+    "size_bytes": 20428,
+    "status": "ok"
+  },
+  {
+    "category": "official_jhep",
+    "url": "https://jhep.sissa.it/jhep/help/JHEP/TeXclass/DOCS/example.tar.gz",
+    "raw_path": "resources/raw/official_jhep/example.tar.gz",
+    "sha256": "513ac8b0fecae548ca1cb816bd5c0226017703050b1b39accb7782ded0982772",
+    "size_bytes": 387496,
+    "status": "ok"
+  },
+  {
+    "category": "official_jhep",
+    "url": "https://jhep.sissa.it/jhep/help/JHEP/TeXclass/DOCS/JHEP-author-doc.tar.gz",
+    "raw_path": "resources/raw/official_jhep/JHEP-author-doc.tar.gz",
+    "sha256": "d42662eeccadc40a3b1cd4c16a2ba9b5d5747affc79e6408592fb4a88ef9c240",
+    "size_bytes": 1036468,
+    "status": "ok"
+  },
+  {
+    "category": "public_peer_review",
+    "url": "https://scipost.org/SciPostPhysCommRep/refereeing",
+    "raw_path": "resources/raw/public_peer_review/SciPostPhysCommRep_refereeing.html",
+    "sha256": "8aeabd6aea494f405f4da19a8d25586060b12af4d62c0c4f98e757b0f5d2bba7",
+    "size_bytes": 3873,
+    "status": "blocked_by_challenge",
+    "extracted_text_path": "resources/extracted/public_peer_review/SciPostPhysCommRep_refereeing.html.txt"
+  },
+  {
+    "category": "public_peer_review",
+    "url": "https://scipost.org/SciPostPhysRev/refereeing",
+    "raw_path": "resources/raw/public_peer_review/SciPostPhysRev_refereeing.html",
+    "sha256": "52f938d041ab24e3ce51ee9dbfa2f8d067af54d8bb2f0b7702942b5ecfa58d36",
+    "size_bytes": 3873,
+    "status": "blocked_by_challenge",
+    "extracted_text_path": "resources/extracted/public_peer_review/SciPostPhysRev_refereeing.html.txt"
+  },
+  {
+    "category": "public_peer_review",
+    "url": "https://scipost.org/SciPostPhysCodeb/refereeing",
+    "raw_path": "resources/raw/public_peer_review/SciPostPhysCodeb_refereeing.html",
+    "sha256": "eeabc0eedd5025a10a50a3ab59b126c7569eae06ecac05c41b7e3aeb9c608d6a",
+    "size_bytes": 3873,
+    "status": "blocked_by_challenge",
+    "extracted_text_path": "resources/extracted/public_peer_review/SciPostPhysCodeb_refereeing.html.txt"
+  },
+  {
+    "category": "public_peer_review",
+    "url": "https://f1000research.com/about",
+    "raw_path": "resources/raw/public_peer_review/F1000Research_about.html",
+    "sha256": "86055b8f6ad375586ca38a82c8286454b443f1793b5fc033d44a273d640305b0",
+    "size_bytes": 152103,
+    "status": "ok",
+    "extracted_text_path": "resources/extracted/public_peer_review/F1000Research_about.html.txt"
+  }
+]

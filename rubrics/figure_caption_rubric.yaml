@@ -1,0 +1,25 @@
+rubric_name: figure_caption
+version: 0.1.0
+purpose: Check whether figure captions are self-locating, informative, and consistent with the main text.
+dimensions:
+  - id: identification
+    fail_signals:
+      - variables or panels not identified
+      - axes or conventions not explained enough for reading
+  - id: interpretive_value
+    fail_signals:
+      - caption restates figure label only
+      - no statement of what reader should notice
+  - id: consistency
+    fail_signals:
+      - notation differs from text
+      - regime or parameter choices do not match discussion
+  - id: restraint
+    fail_signals:
+      - caption makes scientific claim broader than figure shows
+output_requirements:
+  must_report:
+    - figure_label
+    - caption_gap
+    - impact
+    - human_review_required

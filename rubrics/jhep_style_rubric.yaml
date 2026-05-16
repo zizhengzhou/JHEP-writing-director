@@ -1,0 +1,29 @@
+rubric_name: jhep_style
+version: 0.1.0
+purpose: Check whether exposition is restrained, explicit, and suitable for JHEP-style theoretical physics writing.
+dimensions:
+  - id: restraint
+    fail_signals:
+      - overstated novelty
+      - overstated generality
+      - speculative language presented as result
+  - id: precision
+    fail_signals:
+      - vague referents
+      - missing subject for technical claim
+      - undefined shorthand
+  - id: section_fit
+    fail_signals:
+      - abstract contains unnecessary detail or unsupported promises
+      - conclusion exceeds body results
+      - introduction lacks problem positioning
+  - id: citation_use
+    fail_signals:
+      - references listed without argumentative role
+      - previous literature comparison too vague
+output_requirements:
+  must_report:
+    - location
+    - style_issue
+    - why_it_is_jhep_relevant
+    - optionality

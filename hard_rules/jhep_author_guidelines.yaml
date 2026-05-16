@@ -1,0 +1,48 @@
+source_type: official_jhep
+source_priority: 1
+source_url: https://jhep.sissa.it/jhep/help/JHEP/JHEP_author.jsp
+local_raw_path: resources/raw/official_jhep/JHEP_author.jsp.html
+local_extracted_path: resources/extracted/official_jhep/JHEP_author.jsp.html.txt
+accessed_on: 2026-05-16
+rules:
+  - id: JHEP-AUTH-001
+    rule: Use the JHEP template or jheppub package when possible; following the official template is strongly encouraged to reduce production friction.
+    source: JHEP author guidelines and help page
+    status: recommended
+    what_to_check:
+      - whether the manuscript is prepared with JHEP template or compatible layout conventions
+    violation_output:
+      - classify as compliance_recommendation
+      - advise human check of submission readiness
+  - id: JHEP-AUTH-002
+    rule: The title should avoid formulae and references and should be in lower case except for the first word and proper nouns.
+    source: JHEP author manual referenced by author guidelines
+    status: mandatory
+    what_to_check:
+      - formulas in title
+      - citation markers in title
+      - capitalization pattern inconsistent with JHEP guidance
+    violation_output:
+      - classify as hard_rule
+      - identify exact title token causing the issue
+  - id: JHEP-AUTH-003
+    rule: The abstract should appear on the first page and should not contain formulae or bibliographic references.
+    source: JHEP author manual referenced by author guidelines
+    status: mandatory
+    what_to_check:
+      - abstract presence
+      - formula-like math in abstract
+      - citation markers in abstract
+    violation_output:
+      - classify as hard_rule
+      - identify offending abstract span
+  - id: JHEP-AUTH-004
+    rule: Choose keywords from the official keyword list.
+    source: JHEP keyword list
+    status: mandatory
+    what_to_check:
+      - keyword presence
+      - keyword membership in official list
+    violation_output:
+      - classify as hard_rule
+      - list unmatched keywords

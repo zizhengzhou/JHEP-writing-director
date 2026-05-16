@@ -1,0 +1,785 @@
+Help
+Editorial Policy
+Can I can change the keywords after the submission?
+I have prepared a new version after the submission. Can I upload it?
+Who is the corresponding author in JHEP?
+Can I add coauthors after the article has been submitted?
+Who is the editor handling my article? Why do editors remain anonymous?
+Can I suggest referees for my paper?
+The refereeing on my paper is taking longer than expected. What can I do?
+Can I add coauthors after the article has been published?
+What if I need to make corrections, or additions after the article has been published?
+What can I do if my paper is rejected?
+What can I do if my article receives a 'not suitable' decision?
+What is the Journal’s policy on data and other non-standard research objects?
+Latex F.A.Q.
+How do I include the bibliography in my document?
+How do I include line numbers in my document?
+How do I include .ps or .eps figures in my Latex document?
+How do I include .jpg, .pdf or .png figures in my Latex document?
+Are there problems with high resolution images?
+Does your system have any particular Latex requirements?
+Archive preparation F.A.Q.
+When do I need to create an
+				archive file for submission? (.tar.gz or .zip)
+How do I create an archive file
+				for submission? (.tar.gz or .zip)
+What files do I need in my
+				archive?
+Is there a size limitation for my
+				archive?
+Submission FAQ
+How should I prepare my
+				submission if it includes more than one file?
+Can a file name contain
+				spaces?
+Are file names case
+				sensitive?
+What type of files can I
+				submit?
+Submission via web upload: what
+				information is required?
+Submission from the arXiv: what
+				information is required?
+What checks are performed during
+				submission?
+What does the "The system is
+				unable to find the master file" error mean?
+Submission errors after clicking
+		"upload file"
+Invalid parameter
+An error has occurred while
+				connecting to the archive
+The submission "cannot be
+				accepted by the system"
+Submission failure: submitted
+				file size is greater than limit
+Submission failure: empty file
+				received
+System error after clicking "upload
+		file"
+A system error has occured
+Successful submission but there are
+		some problems
+"There is no format available
+				yet" is displayed in the preprint page
+A blank .pdf file has been
+				generated
+The .pdf file is not
+				complete
+Figures are missing from the
+				.pdf file
+Figures are misplaced in the
+				.pdf file
+The references are missing from
+				my .pdf file
+Common errors
+The masterfile is not placed in
+		the root directory of the archive
+Your Latex article includes .png
+		.jpg or .pdf figures
+Some files are missing in the
+		archive
+Latex compilation errors
+		regarding figures
+Latex compilation errors
+		regarding the bibliography
+Latex compilation errors
+		regarding file names
+Latex compilation errors
+		regarding the command \documentclass
+Editorial Policy
+Can I can change the keywords after the submission?
+No, keywords cannot be changed after a paper's submission, because they are the crucial element in deciding who the editor in charge will be, and therefore how the peer review process is determined. Apart from selecting the keywords, at submission time authors can also assign a value to each of them  (25, 50, 75 or 100)  to establish their relevance to the subject matter covered in the preprint.
+I have prepared a new version after the submission. Can I upload it?
+No. Once submitted the article should not be replaced, if the new version differs substantially the article can be withdrawn and resubmitted.
+Who is the corresponding author in JHEP?
+The person making the submission, who is notified of decisions and requested to take action in the various steps of the editorial process. If the paper is accepted for publication the corresponding author  will be asked to accept a copyright form online, on behalf of themselves and their coauthors, The corresponding author should have obtained the written consent of all the other authors beforehand. By accepting the copyright form, it is assumed that all authors have received the final version of the contribution, have agreed to it being submitted to the journal and agree to the terms of the copyright form.
+Can I add coauthors after the article has been submitted?
+The corresponding author of articles submitted to JHEP is responsible for the accuracy of information in regards to coauthors. If coauthors are added/removed after submission they and the editorial office should be informed accordingly, the editorial office will decide case by case if the modification can be approved.
+Who is the editor handling my article? Why do editors remain anonymous?
+The Editorial Board is composed of distinguished and active scientists in the field. Editors in JHEP are selected automatically through an algorithm based on the keywords selected by the authors at submission time. After the paper is assigned to an editor, the editor usually seeks the advice of an expert reviewer, but may equally well decide to review the paper autonomously. Editors and referees generally operate anonymously in order to guarantee an unbiased handling of articles, but are free to reveal their identity to the authors if they so wish.
+Can I suggest referees for my paper?
+Yes, upon submission you can use the 'write to editor' button to suggest suitable referees for your article, however the editor in charge of the article is under no obligation to select them.
+The refereeing on my paper is taking longer than expected. What can I do?
+The editor in charge and the editorial Office are carefully following the processing of your paper and will do their best in order to avoid any undue delay, while favoring quality over speed. It can be a challenge to ensure timely responses, and it can happen that the process takes longer than planned. You can at any time get in touch with the editor in charge to inquire about the status ('write to editor' button on the preprint status page).
+Can I add coauthors after the article has been published?
+No, changes of authorship or in the order of listed authors will not be accepted by the publisher.
+What if I need to make corrections, or additions after the article has been published?
+The only way to modify a published paper is by means of an erratum\addendum. https://jhep.sissa.it/jhep/help/helpLoader.jsp?pgType=author#erratum
+What can I do if my paper is rejected?
+Authors can request to appeal a rejection decision within 12 months, after which any new version will usually be considered as a new submission. Appeals must be scientifically justified and not polemic. Appeals can be assigned to the same editor or a new one on a case by case basis. Second appeals will not be considered unless there is a clear history of unfair treatment of the manuscript. Appeals should be requested within a year's time, after which articles will be considered as new submissions. To guarantee the fair treatment of papers, the processing of appeals is supervised by the scientific directors.
+What can I do if my article receives a 'not suitable' decision?
+Not suitable decisions cannot be appealed. This kind of decision in fact indicates that the paper does not fall within the scope of the Journal and cannot be considered for publication, either because the subject matter is not relevant for it, or because it does not meet its standards.
+What is the Journal’s policy on data files and similar supplementary material?
+JHEP strongly encourages posting data files and similar supplementary material to publicly-accesible, discipline-specific, community-recognised repositories that comply with the
+FAIR principles
+as much as possible.
+In cases where a suitable discipline-specific resource does not exist, such files may be submitted to a generalist repository (for example,
+Zenodo
+), including any such repositories provided by universities, funders or institutions for their affiliated researchers.
+Authors may also wish to explore repository registries such as
+FAIRsharing.org
+and
+re3data.org
+Supplementary material should conform to the
+FAIR
+principles as much as possible.
+Latex F.A.Q.
+How do I include the bibliography in my document?
+Include the references
+directly
+in the latex file:
+\begin{thebibliography}{99}
+\bibitem{Bib1}
+M\`ezard M and Parisi G, \emph{
+Thermodynamics of
+	glasses: a first principles computation}
+, 1999
+	\emph{
+Phys. Rev. Lett.
+}
+{\bf
+82
+} 747.
+...
+\end{thebibliography}
+Use
+Bibtex
+:
+For example:
+\bibliographystyle{plain}
+\bibliography{mydocument}
+in this case you
+must
+import the bbl
+	file correctly in the latex file and include the bbl file
+	in your submitted archive.
+It is useful if you also include the .bib file in the
+	archive to be submitted.
+Further information on Bibtex can be found here:
+- a list of the entry types that can be used in the bib
+	file:
+http://en.wikibooks.org/wiki/LaTeX/Bibliography_Management#Standard_templates
+- a Bibtex tutorial with a list of the bibliography style
+	that can be specified in the latex document:
+http://amath.colorado.edu/documentation/LTeX/reference/faq/bibstyles.html
+Do not
+include the bibliography using
+	the \include or \input command.
+If after submission the bibliography is missing please write to the editorial office at jhep-eo@jhep.sissa.it.
+How do I include line numbers in my document?
+You can use the lineno package which provides line-numbering 
+    and various options for customization as shown in the following example.
+\usepackage{lineno}
+\begin{document}
+\setpagewiselinenumbers
+\linenumbers
+...
+How do I include .ps or .eps figures in my Latex document?
+Use graphicx
+: include the graphicx package at the start of the latex
+		file, immediately after the documentclass statement as shown in the following example:
+\documentclass[11pt,a4paper]{article}
+\usepackage{graphicx}
+...
+then include the figure in the body of your article with the
+		\includegraphics command. Width, height and other options
+		(scale, angle, ... ) can be also be specified.
+\includegraphics[width=60mm,height=70mm]{myfig.eps}
+NB:
+Figure file names are case sensitive and
+must
+not contain spaces.
+How do I include .jpg, .pdf or .png figures in my Latex document?
+You can use
+graphicx
+(include the graphicx package at the start of the latex file)
+	but you
+must
+also add
+\pdfoutput=1
+immediately after the
+\documentclass
+command as shown in the following example:
+\documentclass[11pt,a4paper]{article}
+\pdfoutput=1
+\usepackage{graphicx}
+...
+Important note
+: if you use a package such as jheppub.sty that already includes the graphicx package,
+	it is not necessary to explicitly include graphicx in your .tex file. The following example is acceptable:
+\documentclass[11pt,a4paper]{article}
+\pdfoutput=1
+\usepackage{jheppub}
+...
+NB:
+Figure file names are case sensitive and
+must
+not contain spaces.
+Are there problems with high resolution images?
+If the figure file size is very large, the generation of the
+	pdf will take longer than normal which may result in a system
+	timeout and generate an empty .pdf file (see "
+A blank pdf file has been generated
+").
+The use of very high resolution figures may affect the size
+	of the final .pdf file, increase the download time of your
+	article and increase the time needed to visualize the page
+	containing a very high resolution figure.
+Figures can be used to improve your article, and their
+	readability is very important. Readability does not imply high
+	resolution, so a tradeoff should be made in order not to create
+	an unnecessarily large .pdf file.
+The minimum required resolution for figures in JHEP is 150
+	dpi and the maximum
+should not exceed 250 dpi.
+	Vector images containing fonts must also have the fonts
+	embedded in the files.
+Please consider that if your figures have a resolution
+	higher than the maximum one allowed, they will be reduced in
+	the typesetting phase. If, on the other hand, their resolution
+	is not sufficient, we will ask you to provide a
+	higher-resolution version for those figures that do not meet
+	the minimum resolution requirement. Unfortunately we will not
+	be able to publish your paper if your figures are not compliant
+	with these specifications (150-250 dpi).
+Does your system have any particular Latex requirements?
+Yes
+1. The \documentclass command and all its options
+must
+be typed on a single line.
+2. If you use pdftex you must add
+\pdfoutput=1
+on the line immediately after the
+\documentclass
+command.
+3. File names must not contain spaces and are case
+	sensitive
+4. If you use Bibtex the bib file must be included in the
+	submitted archive
+Archive preparation F.A.Q.
+When do I need to create an archive file for submission? (.tar.gz or .zip)
+If your submission contains more than 1 file, you need to
+	submit a tar.gz or zip archive containing all the necessary
+	files for a successful compilation (see "
+What files do I need in my
+	archive
+")
+How do I create an archive file for submission? (.tar.gz or .zip)
+First locate the folder ('mypaper' in our example) that
+	contains all the files that need to be compressed.
+Linux/MAC tar.gz
+:
+- open a terminal window, and navigate to the 'mypaper'
+	directory (es.
+$ cd
+	mypaper/
+)
+- the main tex file
+must
+be in the 'mypaper'
+	directory (and not in a subdirectory of it)
+- type
+$ tar -cvzf
+	article.tar.gz *
+- this creates an archive called "article.tar.gz" containing
+	all files and folders in the 'mypaper' directory
+Linux/MAC zip
+:
+- open a terminal window, and navigate to the 'mypaper'
+	directory (es.
+$ cd
+	mypaper/
+)
+- the main tex file
+must
+be in the 'mypaper'
+	directory (and not in a subdirectory of it)
+- type
+$ zip article.zip
+	*
+- this creates an archive called "article.zip" containing all
+	files and folders in the 'mypaper' directory
+Windows/MAC zip
+:
+- there are various programs (winzip, stuffit) that produce zip
+	files on windows/Mac. The important point to remember is that
+	the main tex file
+must
+be in the 'mypaper' directory
+	(and not in a subdirectory of it).
+What files do I need in my archive?
+Master file
+:
+TeX/Latex submission - it is the .tex file to compile.
+note
+: the master file must be placed in the root
+	directory of the archive.
+If two or more source files have the same extension (i.e.
+	"main.tex" and "definition.tex"), when submitting your article you
+must
+specify the master file name in the appropriate field (Master
+	file name:), otherwise the submission will fail.
+All figure files
+:
+The files of all the figures used in your article must be
+	included.
+Other files
+:
+- Bibliography files (e.g. .bbl, .bst, .bib. See "
+How do I include the bibliography in my
+	document
+")
+- any non-standard or customized packages used.
+- some files related to the used packages (e.g. always include
+	the .pk, .tfm and .t1, .t2, ..., files if you are using the
+	feynmf package)
+- the definition file(s) and many other.
+Do not include
+: the pdf of your article,
+	unused figures or any other unnecessary files (such as referee report ecc). 
+	Supplementary material can be uploaded separately after the archive upload
+	(see "Supplementary material attached" in the
+JHEP
+	author pages
+),
+Important notes on file names:
+File names are case sensitive and
+must
+not contain
+	spaces.
+Is there a size limitation for my archive?
+Yes.  The maximum archive file size that is accepted for upload is 10MB
+Submission FAQ
+How should I prepare my submission if it includes more than one file?
+If your TeX/LaTeX submission includes multiple files, you should
+	create an archive that
+	includes the tex master file, the files for the figures, if
+	any, and the .bbl file if you have used BibTeX. More than
+	one TeX/LaTeX file can be included in your archive but, in
+	this case, you must indicate the name of the master file in
+	the submission form during the submission process. Please
+	make sure the master file is not saved in a subdirectory of
+	the archive and that the all figures are included in the
+	TeX/LaTeX file.
+Please note that large tables, additional figures, computer
+	programs, output files or video clips can be submitted as
+	additional material, by clicking on the button "upload file"
+	after the successful submission of the article (see
+	"Supplementary material attached" in the
+JHEP
+	author pages
+).
+See also the section "
+What files do I need in my
+	archive
+" and "
+How do I create an
+	archive file
+".
+Can a file name contain spaces?
+No. Please enusure that all file names do not contain
+	spaces
+Remember that if you change the name of the files
+	included/referred in your Latex article (figures' name,
+	bibliography file,...), then the main .tex file has to be
+	updated accordingly.
+Are file names case sensitive?
+Yes. If File1.eps is refered to in the Latex article, the
+	system expects to find File1.eps and not file1.eps
+Remember that if you change the name of the files
+	included/referred in your Latex article (figures' name,
+	bibliography file,...), then the main .tex file has to be
+	updated accordingly.
+What type of files can I submit?
+.tex
+.tar.gz
+.zip
+Other file types are not accepted.
+Submission via web upload: what information is required?
+The figures below provide an example of correctly compiled submission forms.
+The field "arXiv id" in the first window is mandatory and your submission will fail if you do not provide it.
+Then after selecting the appropriate keywords to characterise your work, a third window will show the metadata of your paper as extracted from arXiv, and will allow you to choose the file to be uploaded.
+If more than one .tex file is included in your archive, please specify the master file name; the .tex extension
+must
+be included (e.g. myfile.tex).
+If it is not provided you will recieve the following error:
+"
+The system is unable to find the master
+	file
+"
+and you should repeat the submission process specifying the
+	master file name.
+Submission from the arXiv: what information is required?
+The figures below provides an example of correctly compiled forms.
+The field "arXiv id" in the first window is  mandatory and your submission will  fail if you do not provide it.
+Then after selecting the appropriate keywords to characterise your work, a third window will show the metadata of your paper as extracted from arXiv.
+If more than one .tex file is included in your archive please specify the master file name; the .tex extension
+must
+be included (e.g. myfile.tex).
+If it is not provided you will receive the following error:
+"
+The system is unable to find the master file
+"
+and you should repeat the submission process specifying the
+	master file name.
+What checks are performed during submission?
+There are 6 checks for a successful submission:
+Step 0.
+The extension of the uploaded file is checked. The only
+			extensions accepted are: .tex, .zip and .tar.gz.
+Steps 1 and 2.
+When a compressed archive file is submitted, the system
+			checks that it is not corrupted and can be correctly
+			uncompressed.
+If the system can not uncompress and extract the files
+			from your archive, it will trigger a submission error.
+You can follow the instruction on "
+How do I create an archive file
+" to
+			avoid submission problems.
+Step 3.
+File format checked.
+			The uploaded file format is checked to see that it corresponds to the
+			format selected by you
+Steps 4 and 5.
+The system searches for the master file and returns and
+			error if it can not find it.
+You can follow the instruction on "
+How do I create an archive file
+" to
+			avoid submission problems.
+Step 5.
+The system compiles the Latex file (compilation errors
+			may occur) to create the
+			pdf of the article. If the generation of the pdf takes
+			too long (for example because of large figures included),
+			a timeout may occur.
+If you have a submission error in one of these steps,
+	consult the section "
+The submission cannot be
+	accepted by the system
+".
+Remember that the submission can be completed only if
+	your file compiles successfully on the JHEP server. Therefore,
+	please check the pdf generated by the system.
+What does the "The system is unable to find the master file" error mean?
+It means that the system can not locate the
+master file
+inside the submission
+	archive, and it is probably placed inside a sub-directory of
+	the archive.
+The master file (.tex)
+must
+be placed in the
+	root directory of the archive.
+See "
+How do I create an
+	archive file
+" for more information.
+Submission errors
+You will receive an error message if you have entered an invalid arXiv id, or an invalid parameter in any of the mandatory fields (i.e. "authors", "title", "abstract", etc.)
+When submitting your own file an error message is displayed in one of the following cases:
+the 'file to process' field contains an invalid file name.
+the file you are trying to upload is not supported (e.g. empty files, unsupported formats).
+An error has occurred while connecting to the archive
+Please enter a valid arXiv article id. If the problem persists, please try again later as a connection problem may have occurred.
+wrong arXiv id: please verify that the arXiv id is a valid one. Both old and new arXiv article identifiers are supported (e.g. 1234.5678 or hep-th/12345).
+arXiv.org is temporarily unavailable: please try submitting later.
+The submission was performed too soon after uploading the article to arXiv. The submission therefore fails because preprints uploaded to arXiv are not available for approximately 24 hours.
+ERROR loading the submitted contribution:
+Sorry: there has been a connection error with http://xxx.arxiv.org/ftp/
+Either there is a network error or the site http://arxiv.org is not responding.
+Please try again later or use the web upload submission mode.
+"ERROR loading the submitted contribution:
+Sorry: cannot find archive/0404566 at http://xxx.arxiv.org/ftp/"
+The contribution uploaded to  arXiv is not a .tex file (it may be a .pdf file or an MS Word document). For the time
+                   being the system only accepts submissions from  arXiv of .tex files.
+The submission was performed too soon after uploading the article to the arXiv. The submission therefore fails
+                   because preprints uploaded to the arXiv are not available for approximately 24 hours.
+The submission
+"cannot be accepted by the system"
+An error has occurred in one of the 6 steps of the upload process :
+0
+The file you have uploaded is not supported by our system.
+The uploaded file is not one of the accepted formats: 
+				TeX, LaTeX, .zip and .tar.gz.
+1/2
+File compression: failed. You have submitted an
+			incorrectly compressed file.
+The submitted file/archive is badly compressed 
+			and the system is unable to extract the data.
+The file(s) should be recompressed and tested (by
+			extracting the compressed files), before trying the
+			submission again.
+See also "
+How do I create an archive file
+".
+1/2
+Archive checked: failed. You have submitted an
+			incorrectly archived file.
+The submitted file/archive is badly compressed 
+				and the system is unable to extract the data.
+The file(s) should be recompressed and tested (by
+				extracting the compressed files), before trying the
+				submission again.
+See also "
+How do I create an archive file
+".
+3
+File format checked: failed.
+			The uploaded file format does not correspond to the
+			format selected by you
+The "source contribution format" does not 
+			match the actual format of the contribution being uploaded.
+3/4
+File format checked:
+			FAILED.
+The specified master file is missing from the submitted
+			contribution
+The master file name was not found in the
+				submitted archive file.
+The master file
+MUST
+be in the root directory of the submission archive.
+				Repeat the submission after checking that the master
+				file is actually present in the
+root
+directory of the
+				archive to be submitted.
+3/4
+File format: failed.
+Master file does not correspond to the format selected
+			by you.
+Please ensure that the correct file extension (.tex) is
+			included in the Master file name.
+The master file name is not present in the
+				submitted contribution or has a different extension
+				than the one specified ("source contribution format").
+Repeat the submission after checking that the correct
+				master file is actually presenpresent in the root directory
+				of the archive to be submitted.
+3/4
+File preparation: FAILED.
+The system is unable to find the master file name so
+			you MUST specify it in the submission form
+The system is unable to identify the master file.
+Check that the master file is present in the root
+				directory of the submitted archive.
+Repeat the submission and fill in the "master
+				file name" field.
+4
+File preparation: FAILED.
+Master file does NOT correspond to the format selected
+			by you (.tex)
+The format selected in the checkbox "source
+				contribution format" does not match the format of the
+				contribution that was actually submitted.
+Repeat the submission and select the correct format
+				of your submission.
+4/5
+Latex compilation timeout: the compilation has taken
+			too long
+The contribution can not be successfully compiled
+				within a reasonable period of time.
+Try submitting again.
+If the document you want to submit compiles on your
+				computer and you get this error also in your second
+				attempt, then contact our editorial office with
+				attached the document/archive you want to submit.
+5
+File compilation checked: FAILED.
+There are some LATEX compilation ERRORS. Please check
+			the log file
+The Latex contribution can not be successfully
+				completed becase of some Latex compilation errors.
+In the link "log file" you have access to the tex
+				compilation log.
+Once the error is fixed, create a new archive file and
+				repeat the submission.
+Submission failure: submitted file size is
+greater than limit
+The size of the submitted file exceeds the system limit of 10 MB.
+Try to reduce the size of the archive file you are submitting see "
+What files do I
+	need in my archive?
+" and repeat the submission including 
+	only the files that are strictly necessary your archive.
+If the submitted archive or file includes a video or other
+	files that can be viewed separately from the contribution,
+	these can be submitted as separate attachments after contribution has been uploaded successfully.
+Submission failure: empty file received
+The submitted file is empty. Please check the submitted archive file
+	or try to recreate the archive file
+(see "
+How do I create an archive file
+").
+System error after clicking "upload file"
+A system error has occured
+The main cause of this type of error is that the bibliography is not included correctly in your Latex
+	article.
+See the section "
+How to include the
+	bibliography
+" for more information.
+Successful submission but there are some problems
+"There is no format available yet" is displayed in the preprint page
+An error occurred whilst generating the pdf file. Our technical staff have been
+           informed automatically of the problem and it will be resolved as soon as possible. The
+           author and the editor will be informed by the Editorial Office as soon as the files
+           are available.
+Your submission was performed long ago, the files have been archived and thus
+        are no longer readily available on the page. Should you need to access them,
+        please write to the editorial office at jhep-eo@jhep.sissa.it.
+A blank .pdf file has been generated
+An error occured during the pdf generation.
+Please inform the
+Editorial Office
+of the problem.
+This problem is mainly caused by a timeout due to large
+	images in the article. If this is the case, please use smaller
+	sized images in future submissions.
+The .pdf file is not complete
+This is usually due to a problem with a figure file (e.g.
+	the figure is corrupted or has a technical problem).
+Please inform the
+Editorial Office
+of the problem.
+If this is the case, in future submissions, please check
+	integrity of your figures before submission.
+Figures are missing from the .pdf file
+Please inform the
+Editorial Office
+of the problem.
+In a Latex submission, it could be that the figures are
+		corrupted or need additional files/package not present in
+		the archive. (see
+"What files do I need in my
+ 		archive
+")
+Figures are misplaced in the .pdf file
+All figures should be cited in the text, therefore the
+	misplacement should not affect the content of the article.
+Please inform the
+Editorial Office
+if the problem affects the readability of your article.
+The references are missing from my .pdf file
+Please inform the
+Editorial Office
+For future submission please check that:
+the bibliography files are properly included
+(see "
+How to include the bibliography in
+		your document
+")
+the bibliography style file (.bst) used to generate the
+		bibliography is also included.
+Common errors
+The most common errors relate to
+figures
+,
+bibliography
+and
+file names
+:
+the masterfile is not placed inside the root directory of
+	the archive or was not specified in the submission form
+your Latex article uses .png, .jpg or .pdf figures and
+	\pdfoutput=1 is missing in the line following the
+	\documentclass command
+a figure is missing in the archive.
+a .tex file is missing in the archive.
+there are spaces in the file names
+The masterfile is not placed in the root directory of the archive
+The master file (.tex)
+must
+be placed in the
+	root directory of the archive.
+See "
+The system is unable to find the
+	master file
+".
+Your Latex article includes .png .jpg or .pdf figures
+If your Latex article uses .png, .jpg or .pdf figures, then a
+	Pdflatex compilation is required.
+You must add
+\pdfoutput=1
+on a separate
+	line immediately after the
+\documentclass
+command
+	as shown in the following example:
+\documentclass[11pt,a4paper]{article}
+\pdfoutput=1
+\usepackage{graphicx}
+...
+Remember that ps and eps images are not allowed in pdflatex.
+(see also "
+Pdflatex
+")
+Some files are missing in the archive
+See the section "
+What
+	files do I need in my archive
+".
+Latex compilation errors regarding figures
+Latex compilation errors regarding figures are very
+	frequent. The most common reasons are:
+The figures included in your article have extension .png
+		.jpg or .pdf and \pdfoutput=1 is missing (see "
+Pdflatex
+")
+The file names contain spaces.
+(see "
+Can a file name contain
+		spaces?
+")
+A figure is missing in the submitted archive.
+(see "
+How do I create an
+		archive file
+")
+The figure file name does not match the one in the latex
+		file.
+(Remember filenames are case sensitive and no spaces are
+		allowed).
+Latex compilation errors regarding the bibliography
+If the system can not locate the bibliography file, it will
+	generate an error. The most common reasons are:
+the bibliography is included using the
+\include
+command.
+Please see "
+How do I include the bibliography in my document?
+"
+the bbl file is missing. In this case please include the
+		bbl file in the archive for the submission.
+Latex compilation errors regarding file names
+The most common errors are:
+there are spaces in the filenames.
+Please see "
+Can a file name
+		contain spaces?
+"
+the actual file name does not correspond to the one
+		specified in the latex document.
+(Remember filenames are case sensitive and no spaces are
+		allowed).
+Latex compilation errors regarding the command \documentclass
+The \documentclass command
+and all its options
+must
+	be typed on one line.
+The following will produce an error:
+\documentclass[a4paper,
+11pt,
+twocolumn]
+{article}
+The following is correct:
+\documentclass[a4paper, 11pt, twocolumn] {article}
+Copyright © SISSA - Trieste (Italy) - 1997-2026.
+Sissa Medialab srl - Partita IVA: 01097780322   |
+Cookie Policy
+|
+Privacy Notice

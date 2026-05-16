@@ -1,0 +1,31 @@
+rubric_name: paragraph_logic
+version: 0.1.0
+purpose: Check whether paragraphs carry a clear argumentative function and connect evidence to claims.
+dimensions:
+  - id: topic_function
+    question: Is the paragraph's role clear?
+    fail_signals:
+      - paragraph starts without clear topic or purpose
+      - multiple claims with no ordering
+  - id: sentence_progression
+    question: Do sentences progress from setup to evidence to inference?
+    fail_signals:
+      - abrupt jumps
+      - unsupported inference
+      - unexplained notation shift
+  - id: equation_bridge
+    question: Are equations introduced and interpreted in prose?
+    fail_signals:
+      - displayed equation appears without textual setup
+      - equation is referenced later without prior interpretation
+  - id: figure_bridge
+    question: Are figures or tables integrated into the paragraph logic?
+    fail_signals:
+      - figure is cited but not described
+      - reader is told to inspect figure without analytical takeaway
+output_requirements:
+  must_report:
+    - location
+    - logic_gap
+    - why_reader_may_fail
+    - minimum_safe_fix_direction

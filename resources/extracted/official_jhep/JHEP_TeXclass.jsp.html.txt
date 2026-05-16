@@ -1,0 +1,27 @@
+Help
+The LaTeX package for JHEP
+In order to make JHEP papers as homogeneous as possible, authors are
+			invited to follow the instructions described in the author manual
+Author manual:
+jhep-author-manual.pdf
+A LaTeX2e package is also distributed, which is useful in preparing 
+			the preprint to be submitted to the journal. It is easy to use and 
+			contains many features that will help the authors in writing their papers.
+Also available are a bst file and an example tex file.
+jheppub package:
+jheppub.sty
+BibTeX style file:
+JHEP.bst
+(latest version 2.18);
+example tex file:
+example.tar.gz
+Full set of
+files and documentation
+for preparing
+preprints
+.
+Copyright © SISSA - Trieste (Italy) - 1997-2026.
+Sissa Medialab srl - Partita IVA: 01097780322   |
+Cookie Policy
+|
+Privacy Notice

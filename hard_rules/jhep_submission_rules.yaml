@@ -1,0 +1,37 @@
+source_type: official_jhep
+source_priority: 1
+source_url: https://jhep.sissa.it/jhep/help/helpLoader.jsp?pgType=submissionFAQ
+local_raw_path: resources/raw/official_jhep/submissionFAQ.html
+local_extracted_path: resources/extracted/official_jhep/submissionFAQ.html.txt
+accessed_on: 2026-05-16
+rules:
+  - id: JHEP-SUB-001
+    rule: Figure filenames must not contain spaces, and filename case must match what is used in the TeX source.
+    source: JHEP submission FAQ
+    status: mandatory
+    what_to_check:
+      - spaces in graphic filenames
+      - case mismatch between includegraphics call and actual asset
+    violation_output:
+      - classify as hard_rule
+      - report filename mismatch explicitly
+  - id: JHEP-SUB-002
+    rule: If BibTeX is used, include the generated .bbl file in the submission package.
+    source: JHEP author guidance and submission-related help
+    status: mandatory
+    what_to_check:
+      - bibliography workflow
+      - presence of .bbl in submission bundle
+    violation_output:
+      - classify as hard_rule
+      - report missing submission artifact
+  - id: JHEP-SUB-003
+    rule: Manuscripts must compile successfully on the journal server; required nonstandard files must be included.
+    source: JHEP author guidance
+    status: mandatory
+    what_to_check:
+      - missing custom style dependencies
+      - compile-blocking packaging omissions
+    violation_output:
+      - classify as hard_rule
+      - mark as submission_blocker

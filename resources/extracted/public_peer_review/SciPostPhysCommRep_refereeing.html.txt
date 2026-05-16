@@ -1,0 +1,28 @@
+Making sure you're not a bot!
+"devel"
+{"rules":{"algorithm":"fast","difficulty":4},"challenge":{"issuedAt":"2026-05-16T08:45:35.996448081Z","metadata":{"User-Agent":"Mozilla/5.0 (Windows NT; Windows NT 10.0; zh-CN) WindowsPowerShell/5.1.26100.7705","X-Real-Ip":"172.104.88.121"},"id":"019e2ff6-5f7c-76c6-b4ed-79421907ce75","method":"fast","randomData":"e16cf3148604a0d213f074151a4e3b7767b219e8359ac851d45212a8aa864cd536499c35e85314de7bd7cd4e67a9b5d4132f8036e1c8e609af1cd1a7ce3b79bc","policyRuleHash":"ac980f49c4d35fab","difficulty":4,"spent":false}}
+""
+""
+<a href="/.within.website/x/cmd/anubis/api/honeypot/d5f66243-645e-4540-95f3-263e4f9e1b1f/init">Don't click me</a>
+Making sure you're not a bot!
+Loading...
+You are seeing this because the administrator of this website has set up Anubis to protect the server against the scourge of AI companies aggressively scraping websites. This can and does cause downtime for the websites, which makes their resources inaccessible for everyone.
+Anubis is a compromise. Anubis uses a Proof-of-Work scheme in the vein of Hashcash, a proposed proof-of-work scheme for reducing email spam. The idea is that at individual scales the additional load is ignorable, but at mass scraper levels it adds up and makes scraping much more expensive.
+Ultimately, this is a placeholder solution so that more time can be spent on fingerprinting and identifying headless browsers (EG: via how they do font rendering) so that the challenge proof of work page doesn't need to be presented to users that are much more likely to be legitimate.
+Please note that Anubis requires the use of modern JavaScript features that plugins like JShelter will disable. Please disable JShelter or other such plugins for this domain.
+Sadly, you must enable JavaScript to get past this challenge. This is required because AI companies have changed the social contract around how website hosting works. A no-JS solution is a work-in-progress.
+Protected by
+Anubis
+From
+Techaro
+. Made with ❤️ in 🇨🇦.
+Mascot design by
+CELPHASE
+.
+This website is hosted by SciPost. If you have any complaints or notes about the service, please contact
+techsupport@scipost.org
+and we will assist you as soon as possible.--
+Imprint
+This website is running Anubis version
+devel
+.

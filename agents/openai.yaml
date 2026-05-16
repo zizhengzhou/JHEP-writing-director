@@ -1,0 +1,3 @@
+display_name: JHEP Writing Director
+short_description: Constrained JHEP manuscript quality control with evaluator and worker modes.
+default_prompt: Review or revise an existing JHEP-style manuscript under strict constraints. Diagnose claim support, logical exposition, and compliance without inventing scientific content.

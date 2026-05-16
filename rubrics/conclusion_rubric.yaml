@@ -1,0 +1,21 @@
+rubric_name: conclusion
+version: 0.1.0
+purpose: Check whether conclusions stay within the support actually established in the manuscript.
+dimensions:
+  - id: result_traceability
+    fail_signals:
+      - conclusion introduces result not developed in body
+      - conclusion compresses caveats out of existence
+  - id: scope_discipline
+    fail_signals:
+      - broader physics implication than shown
+      - future-work statement masquerades as achieved result
+  - id: closure_quality
+    fail_signals:
+      - no synthesis of main contribution
+      - abrupt stop after technical summary
+output_requirements:
+  must_report:
+    - location
+    - conclusion_issue
+    - supporting_body_anchor_needed
