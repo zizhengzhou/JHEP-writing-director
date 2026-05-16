@@ -7,7 +7,7 @@ This document records what is already complete, what is usable now, and what rem
 - Git repository initialized and committed
 - installable Codex skill structure created
 - role split defined for evaluator, worker, and verification
-- prompt contracts drafted and connected to local JHEP resources
+- prompt contracts drafted and made self-contained for runtime use
 - initial JHEP hard-rule files created
 - initial rubrics created
 - official JHEP source materials downloaded locally
@@ -21,6 +21,8 @@ This document records what is already complete, what is usable now, and what rem
 - evaluator and worker prompts updated from the paper-card synthesis
 - two traceable prompt-testing iterations completed with evaluator and worker subagents
 - minimal self-contained user-facing runtime package added under `dist/jhep-writing-director/`
+- runtime prompt design documented: user-facing prompts must not require loading other repository files
+- release check script added for self-contained runtime packages
 
 ## Usable now
 

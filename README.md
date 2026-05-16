@@ -1,6 +1,6 @@
 # JHEP Writing Director
 
-This repository develops a conservative, auditable AI skill for JHEP manuscript writing quality control. The target is not idea generation, outline design, or co-authorship. The target is constrained review and constrained local revision of an already existing high-energy-physics manuscript. The repo is intended to be installable as a Codex skill and maintainable through normal Git contribution flow.
+This repository develops a conservative, auditable AI skill for JHEP manuscript writing quality control. The target is not idea generation, outline design, or co-authorship. The target is constrained review and constrained local revision of an already existing high-energy-physics manuscript. The repository produces a small installable Codex skill package and also keeps the development evidence needed for maintenance and review.
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ The installable user version is intentionally small and self-contained. It embed
 
 ## Development repo vs user skill
 
-Use `dist/jhep-writing-director/` for ordinary installation and use.
+Use `dist/jhep-writing-director/` for ordinary installation and use. That directory is the user-facing skill.
 
 Use the repository root only for:
 
@@ -32,6 +32,8 @@ Use the repository root only for:
 - prompt iteration
 - audit trail preservation
 - contributor workflow
+
+Runtime prompts must be self-contained. They should embed the distilled rule and writing-pattern guidance directly, rather than instructing the user or agent to read `resources/`, `hard_rules/`, `corpora/`, `rubrics/`, `docs/`, or development prompt files.
 
 ## Non-goals
 
@@ -107,11 +109,11 @@ Disallowed behavior:
 - `THIRD_PARTY_NOTICES.md`: boundary note for downloaded external materials.
 - `resources/`: local raw source files, extracted text, and resource manifest.
 - `scripts/`: refresh and extraction scripts for source resources.
-- `SKILL.md`: draft behavior contract for the eventual skill.
+- `SKILL.md`: development copy of the behavior contract.
 - `CONTRIBUTING.md`: collaboration rules for contributors to the shared skill repo.
-- `prompts/`: role prompts and verification prompts.
-- `rubrics/`: scoring and diagnostic rubrics.
-- `hard_rules/`: structured summaries of official JHEP rules.
+- `prompts/`: development role prompts and verification prompts.
+- `rubrics/`: development scoring and diagnostic rubrics.
+- `hard_rules/`: development structured summaries of official JHEP rules.
 - `corpora/`: structured extraction targets for best-practice papers and public peer review.
 - `examples/`: future evaluator and worker output examples.
 - `docs/`: collection strategy, human review flow, copyright notes.

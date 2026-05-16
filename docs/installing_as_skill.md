@@ -31,4 +31,4 @@ The repository root remains the development workspace. Use it for source collect
 
 ## Contribution expectation
 
-Installable use and contributor use should share the same files. Avoid a separate generated skill copy unless packaging later requires it.
+Contributor changes may touch development files, but release-ready runtime behavior must be promoted into `dist/jhep-writing-director/SKILL.md` as self-contained Markdown. Do not add runtime instructions that require loading `resources/`, `hard_rules/`, `corpora/`, `rubrics/`, `docs/`, or `prompts/`.

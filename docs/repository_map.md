@@ -5,7 +5,7 @@ This document explains what each top-level directory or file is for and whether 
 ## Top level
 
 - `SKILL.md`
-  - development-repo runtime draft and reference skill contract
+  - development copy of the skill behavior contract
 - `agents/openai.yaml`
   - install and UI metadata for Codex
 - `README.md`
@@ -24,11 +24,13 @@ This document explains what each top-level directory or file is for and whether 
   - minimal user-facing runtime package
   - intended ordinary install target
 
-## Runtime-critical directories
+## Development synthesis directories
+
+These directories are important for maintaining and auditing the skill, but they are not required by ordinary end users. Runtime guidance promoted from these files should be distilled into the self-contained package under `dist/jhep-writing-director/`.
 
 ### `prompts/`
 
-Prompt contracts used by the skill:
+Development prompt contracts used while maintaining the skill:
 
 - `global_contract.md`: global safety and role constraints
 - `evaluator_prompt.md`: diagnosis-only mode
@@ -44,11 +46,11 @@ Structured JHEP compliance rules derived from official materials:
 - submission/package guidance
 - reference guidance
 
-These files are the primary compliance source for the current skill.
+These files are source evidence for maintainers. The installable runtime skill must embed the distilled compliance guidance instead of asking users to load these files.
 
 ### `rubrics/`
 
-Non-compliance evaluation frameworks:
+Non-compliance evaluation frameworks for development and prompt iteration:
 
 - claim support
 - paragraph logic
@@ -57,7 +59,7 @@ Non-compliance evaluation frameworks:
 - conclusion discipline
 - evaluator behavior
 
-These guide diagnosis and revision priorities once hard-rule checks are handled.
+These guide development of diagnosis and revision priorities. The user-facing skill should contain only the compact operational guidance distilled from them.
 
 ### `resources/`
 
@@ -69,7 +71,7 @@ Local source materials and extracted text.
 - `extracted/public_peer_review/`: text extraction and notes for auxiliary review sources
 - `source_manifest.json`: source inventory with status and checksums
 
-For the current v0 skill, `resources/extracted/official_jhep/` is the most important subdirectory.
+For maintainers, `resources/extracted/official_jhep/` is the most important official-source evidence directory. Ordinary users do not need it for normal skill use.
 
 ## Development-support directories
 
@@ -113,4 +115,4 @@ For ordinary users, install:
 - `dist/jhep-writing-director/SKILL.md`
 - `dist/jhep-writing-director/USAGE.md`
 
-The full repository is for development, maintenance, and auditability.
+The full repository is for development, maintenance, contribution, and auditability. A copied `dist/jhep-writing-director/` directory should remain usable by itself.

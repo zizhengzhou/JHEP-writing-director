@@ -45,3 +45,9 @@ Runtime materials should include only:
 ## Release check
 
 Before release, search the user-facing skill package for instructions that require loading external local files. The runtime package should remain usable when copied alone.
+
+Maintainers can run:
+
+```powershell
+python scripts/check_runtime_self_contained.py
+```
