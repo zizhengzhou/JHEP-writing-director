@@ -15,6 +15,15 @@ The skill is intended to help with:
 
 The repository root is intended to be the installable skill directory because it contains `SKILL.md`, `agents/openai.yaml`, prompts, rubrics, and bundled resources. A user can clone the repository into a Codex skills directory under the folder name `jhep-writing-director`, then refresh resources with the scripts in `scripts/` when needed.
 
+## Development repo vs installable skill
+
+This repository currently serves both as:
+
+- the installable skill directory
+- the development and collaboration repository
+
+That is why the file tree is larger than a minimal runtime-only package. The runtime-critical files live in `SKILL.md`, `agents/`, `prompts/`, `hard_rules/`, `rubrics/`, and the usable part of `resources/`. The remaining files support maintenance, auditing, contribution, and future extension.
+
 ## Non-goals
 
 The project must not turn the agent into a scientific co-author. In particular:
@@ -98,6 +107,38 @@ Disallowed behavior:
 - `docs/`: collection strategy, human review flow, copyright notes.
 - `TODO.md`: prioritized next steps.
 
+See `docs/repository_map.md` for a fuller directory-by-directory explanation.
+
+## What is already done
+
+- Initialized the repository as an installable Codex skill.
+- Defined the evaluator, worker, and verification role split.
+- Added initial prompt contracts under `prompts/`.
+- Added initial rubrics under `rubrics/`.
+- Added initial structured JHEP hard rules under `hard_rules/`.
+- Downloaded official JHEP source materials into `resources/raw/official_jhep/`.
+- Extracted local readable text and a manifest into `resources/extracted/` and `resources/source_manifest.json`.
+- Added contributor guidance, licensing, third-party notices, and install notes.
+
+## What is currently usable
+
+The current version is a conservative v0 that can already support:
+
+- JHEP-oriented compliance checking for title, abstract, keywords, references, figure/table handling, and submission-package details when the relevant input files are provided
+- evaluator-style diagnosis of claim support, logic bridges, and restrained JHEP-style exposition
+- worker-style local revision under strict meaning-preservation constraints
+- verification of role-boundary violations and obvious overreach
+
+The current version does not yet depend on a populated best-practice paper corpus or a populated public peer-review pattern corpus.
+
+## What is not finished yet
+
+- best-practice paper cards are still templates, not a populated corpus
+- public peer-review pattern cards are still templates, not a populated corpus
+- browser-assisted refresh for challenge-protected SciPost pages is not implemented
+- example evaluator outputs and worker revisions are not populated yet
+- a dedicated verifier script is not implemented yet
+
 ## Initial workflow
 
 1. Refresh local official and auxiliary sources into `resources/raw/`.
@@ -112,3 +153,5 @@ Disallowed behavior:
 ## Current state
 
 This initial state contains the project skeleton, initial rule schemas, prompt drafts, rubrics, downloaded official JHEP resources, extracted local text, and a first-pass source manifest.
+
+For a structured status summary, see `docs/current_status.md`.
