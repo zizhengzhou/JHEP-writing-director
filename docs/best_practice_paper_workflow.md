@@ -108,7 +108,7 @@ After paper cards exist:
 
 1. Identify repeated writing patterns across multiple cards.
 2. Update rubrics only when a pattern improves diagnosis or safe revision.
-3. Update prompts only with compact behavioral instructions, not paper-specific examples.
+3. Update prompts only by embedding compact behavioral instructions, not by referencing paper-card files or development paths.
 4. Keep JHEP hard rules higher priority than paper-card patterns.
 5. Add examples only after a pattern has been checked against at least two papers or explicitly accepted by a human reviewer.
 

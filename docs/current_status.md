@@ -20,6 +20,7 @@ This document records what is already complete, what is usable now, and what rem
 - paper-card pattern synthesis drafted
 - evaluator and worker prompts updated from the paper-card synthesis
 - two traceable prompt-testing iterations completed with evaluator and worker subagents
+- minimal self-contained user-facing runtime package added under `dist/jhep-writing-director/`
 
 ## Usable now
 

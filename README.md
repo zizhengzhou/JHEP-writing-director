@@ -13,16 +13,25 @@ The skill is intended to help with:
 
 ## Installation model
 
-The repository root is intended to be the installable skill directory because it contains `SKILL.md`, `agents/openai.yaml`, prompts, rubrics, and bundled resources. A user can clone the repository into a Codex skills directory under the folder name `jhep-writing-director`, then refresh resources with the scripts in `scripts/` when needed.
+This repository now distinguishes between:
 
-## Development repo vs installable skill
+- the development repository at the root
+- the user-facing installable skill in `dist/jhep-writing-director/`
 
-This repository currently serves both as:
+The installable user version is intentionally small and self-contained. It embeds the current distilled runtime behavior directly in a small number of Markdown files and does not require the user to maintain local resources, rule files, paper cards, prompts, rubrics, or scripts.
 
-- the installable skill directory
-- the development and collaboration repository
+## Development repo vs user skill
 
-That is why the file tree is larger than a minimal runtime-only package. The runtime-critical files live in `SKILL.md`, `agents/`, `prompts/`, `hard_rules/`, `rubrics/`, and the usable part of `resources/`. The remaining files support maintenance, auditing, contribution, and future extension.
+Use `dist/jhep-writing-director/` for ordinary installation and use.
+
+Use the repository root only for:
+
+- source collection
+- rule maintenance
+- paper-card extraction
+- prompt iteration
+- audit trail preservation
+- contributor workflow
 
 ## Non-goals
 
@@ -93,6 +102,7 @@ Disallowed behavior:
 
 ## Repository layout
 
+- `dist/jhep-writing-director/`: minimal user-facing runtime skill package.
 - `LICENSE`: license for repository-authored files.
 - `THIRD_PARTY_NOTICES.md`: boundary note for downloaded external materials.
 - `resources/`: local raw source files, extracted text, and resource manifest.
@@ -129,7 +139,7 @@ The current version is a conservative v0 that can already support:
 - worker-style local revision under strict meaning-preservation constraints
 - verification of role-boundary violations and obvious overreach
 
-The current version does not yet depend on a populated best-practice paper corpus or a populated public peer-review pattern corpus.
+The user-facing runtime version in `dist/jhep-writing-director/` is self-contained and does not require a populated local corpus or local raw resources for ordinary use.
 
 ## What is not finished yet
 

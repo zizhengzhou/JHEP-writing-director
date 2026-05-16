@@ -5,8 +5,7 @@ This document explains what each top-level directory or file is for and whether 
 ## Top level
 
 - `SKILL.md`
-  - main runtime entry for the skill
-  - describes trigger conditions, role split, usable resources, and working order
+  - development-repo runtime draft and reference skill contract
 - `agents/openai.yaml`
   - install and UI metadata for Codex
 - `README.md`
@@ -21,6 +20,9 @@ This document explains what each top-level directory or file is for and whether 
   - boundary note for downloaded external materials
 - `requirements.txt`
   - Python dependency for local extraction scripts
+- `dist/jhep-writing-director/`
+  - minimal user-facing runtime package
+  - intended ordinary install target
 
 ## Runtime-critical directories
 
@@ -106,14 +108,9 @@ Reserved for future regression and demonstration examples. Currently mostly plac
 
 ## Minimal practical install set
 
-If someone wants the skill with the current behavior and does not need contributor tooling, the most important files are:
+For ordinary users, install:
 
-- `SKILL.md`
-- `agents/openai.yaml`
-- `prompts/`
-- `hard_rules/`
-- `rubrics/`
-- `resources/extracted/official_jhep/`
-- `resources/source_manifest.json`
+- `dist/jhep-writing-director/SKILL.md`
+- `dist/jhep-writing-director/USAGE.md`
 
-The full repository is still useful because it preserves auditability and refresh tooling.
+The full repository is for development, maintenance, and auditability.

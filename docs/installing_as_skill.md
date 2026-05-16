@@ -1,6 +1,6 @@
 # Installing as a skill
 
-The repository root is designed to be the skill directory.
+The recommended user-facing install target is `dist/jhep-writing-director/`.
 
 ## Expected install shape
 
@@ -8,33 +8,26 @@ The repository root is designed to be the skill directory.
 <codex-skills-dir>/
   jhep-writing-director/
     SKILL.md
-    agents/openai.yaml
-    prompts/
-    rubrics/
-    hard_rules/
-    corpora/
-    resources/
+    USAGE.md
 ```
 
 ## After install
 
 - Use `SKILL.md` as the trigger and behavior contract.
-- Use local resources in `resources/` before browsing.
-- Refresh source materials with `scripts/fetch_resources.ps1` and rebuild extracted text with `scripts/extract_resources.py` when source freshness matters.
+- The packaged skill is self-contained and should not require any extra repository files during ordinary use.
 
 ## What an end user actually needs
 
 For ordinary usage, the most important files are:
 
 - `SKILL.md`
-- `agents/openai.yaml`
-- `prompts/`
-- `hard_rules/`
-- `rubrics/`
-- `resources/extracted/official_jhep/`
-- `resources/source_manifest.json`
+- `USAGE.md`
 
 The rest of the repository mainly supports development, auditing, and contribution.
+
+## For maintainers
+
+The repository root remains the development workspace. Use it for source collection, prompt iteration, paper-card extraction, and audit logging. Do not ask ordinary users to install the full root tree.
 
 ## Contribution expectation
 
