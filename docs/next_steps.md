@@ -4,9 +4,9 @@ This document records future proposals without expanding the current skill beyon
 
 ## Near-term proposals
 
-1. Review the six downloaded JHEP-priority best-practice candidates.
-2. Convert the first reviewed batch into structured paper cards.
-3. Extract repeated writing patterns from those cards and only then update prompts or rubrics.
+1. Review the six drafted paper cards for human acceptance or correction.
+2. Test the updated prompts on real manuscript excerpts.
+3. Turn successful real-excerpt tests into stable evaluator and worker examples.
 4. Add browser-assisted refresh for SciPost public peer-review pages that are currently blocked by anti-bot protection.
 5. Convert accessible public review material into structured peer-review pattern cards.
 6. Add example evaluator outputs and worker revision examples for regression testing.

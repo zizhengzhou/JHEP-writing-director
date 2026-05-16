@@ -1,0 +1,38 @@
+title: "Non-Gaussian features of primordial fluctuations in single field inflationary models"
+authors:
+  - "Juan Maldacena"
+year: 2003
+field: "cosmology, inflation, quantum field theory in curved spacetime"
+venue: "JHEP 0305 (2003) 013"
+source_url: "https://arxiv.org/abs/astro-ph/0210603"
+local_raw_path: "resources/raw/best_practice_papers/astro-ph_0210603/"
+selection_reason: "Canonical JHEP paper with careful derivation-to-interpretation flow, explicit approximations, and restrained conclusions."
+abstract_pattern:
+  - "States the physical quantity and model class before discussing the calculation."
+  - "Keeps the result description tied to the stated setup rather than making broad observational claims."
+introduction_logic:
+  - "Moves from cosmological motivation to why the specific observable is informative."
+  - "Signals the calculation strategy before entering technical sections."
+equation_introduction_pattern:
+  - "Important formulae are introduced after the relevant assumptions and variables are named."
+  - "Long derivations are periodically connected back to the observable being computed."
+figure_table_discussion_pattern:
+  - "The paper relies more on analytic exposition than figure-driven argument; visual material is not used as a substitute for reasoning."
+claim_qualification_pattern:
+  - "Claims are restricted to the single-field slow-roll setting and its stated approximations."
+  - "Interpretive statements distinguish calculated results from broader phenomenological implications."
+assumptions_and_validity_pattern:
+  - "Assumptions are made visible before they are used in the derivation."
+  - "The regime of validity is carried through the argument rather than relegated to one caveat."
+conclusion_pattern:
+  - "Summarizes what was computed and what can be inferred without overstating observational reach."
+useful_writing_practices:
+  - "For dense derivations, require periodic prose checkpoints that say what has just been established."
+  - "Evaluator should ask whether each later interpretation still sits within the assumptions stated earlier."
+things_not_to_imitate:
+  - "Do not treat a highly technical derivation as self-explanatory for all readers; the skill should still flag missing local bridges."
+relevance_to_evaluator:
+  - "Useful for checking whether assumptions and approximations are visible before claims depend on them."
+  - "Useful for checking that conclusions do not outrun the derived regime."
+relevance_to_worker:
+  - "Use as a model for adding local bridge language only when the source already contains the needed assumptions and definitions."

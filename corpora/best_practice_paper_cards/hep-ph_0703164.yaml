@@ -1,0 +1,39 @@
+title: "The strongly-interacting light Higgs"
+authors:
+  - "G. F. Giudice"
+  - "C. Grojean"
+  - "A. Pomarol"
+  - "R. Rattazzi"
+year: 2007
+field: "phenomenology, electroweak symmetry breaking, effective field theory"
+venue: "JHEP 0706 (2007) 045"
+source_url: "https://arxiv.org/abs/hep-ph/0703164"
+local_raw_path: "resources/raw/best_practice_papers/hep-ph_0703164/"
+selection_reason: "Clear phenomenology/EFT paper that distinguishes parameterization, assumptions, and collider implications."
+abstract_pattern:
+  - "States the model or framework class and the main phenomenological purpose."
+  - "Keeps implications attached to the stated setup."
+introduction_logic:
+  - "Moves from physics motivation to a compact parameterization and then to phenomenological consequences."
+  - "Explains why the chosen variables organize the problem."
+equation_introduction_pattern:
+  - "Parameters are introduced with their role in the physical interpretation."
+  - "Formulae are tied to assumptions about dynamics and scale."
+figure_table_discussion_pattern:
+  - "Phenomenological outputs are connected to parameter choices and interpretation."
+claim_qualification_pattern:
+  - "Separates model-independent structure from model-sensitive consequences."
+  - "Uses qualifiers tied to assumptions instead of generic hedging."
+assumptions_and_validity_pattern:
+  - "Validity is framed through scale, interaction strength, and EFT applicability."
+conclusion_pattern:
+  - "Emphasizes what the parameterization clarifies and what collider implications follow under assumptions."
+useful_writing_practices:
+  - "Evaluator should ask whether phenomenological conclusions are tied to parameter choices and assumptions."
+  - "Worker should preserve model-dependence qualifiers when improving prose."
+things_not_to_imitate:
+  - "Do not make a compact parameterization sound model-independent unless the text establishes it."
+relevance_to_evaluator:
+  - "Useful for checking model-independent versus model-dependent claim boundaries."
+relevance_to_worker:
+  - "Useful for tightening statements about assumptions, parameter regimes, and collider implications."

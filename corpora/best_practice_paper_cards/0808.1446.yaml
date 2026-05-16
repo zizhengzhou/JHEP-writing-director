@@ -1,0 +1,38 @@
+title: "What is the simplest quantum field theory?"
+authors:
+  - "Nima Arkani-Hamed"
+  - "Freddy Cachazo"
+  - "Jared Kaplan"
+year: 2010
+field: "scattering amplitudes, supersymmetric field theory"
+venue: "JHEP 1009 (2010) 016"
+source_url: "https://arxiv.org/abs/0808.1446"
+local_raw_path: "resources/raw/best_practice_papers/0808.1446/"
+selection_reason: "Long and ambitious paper with unusually strong orientation, signposting, and explanation of why technical simplifications matter."
+abstract_pattern:
+  - "Frames a conceptual question before listing technical achievements."
+  - "Uses strong motivation, but the extraction should treat this as field-specific rhetoric rather than a default style."
+introduction_logic:
+  - "Uses staged signposting to make a long technical argument navigable."
+  - "Connects simplification of calculations to conceptual understanding."
+equation_introduction_pattern:
+  - "Technical formulae are presented as part of a larger narrative about structure and simplification."
+  - "Definitions are often followed by interpretation of why they reduce complexity."
+figure_table_discussion_pattern:
+  - "Visual or structural aids support the conceptual narrative when present."
+claim_qualification_pattern:
+  - "The paper makes ambitious claims, so extraction should distinguish successful signposting from rhetorical breadth."
+assumptions_and_validity_pattern:
+  - "The technical setting is specialized and should be kept visible when using its writing patterns."
+conclusion_pattern:
+  - "Synthesizes conceptual gains rather than merely restating results."
+useful_writing_practices:
+  - "Use section-level signposts before complex technical development."
+  - "Evaluator should check whether ambitious claims have local technical anchors."
+things_not_to_imitate:
+  - "Do not import expansive novelty language into conservative manuscript QC."
+  - "Do not treat memorable framing as a substitute for support."
+relevance_to_evaluator:
+  - "Useful for flagging when conceptual claims lack the signposting and support needed to carry them."
+relevance_to_worker:
+  - "Useful for local bridge sentences that clarify why a definition or equation matters, without adding new content."

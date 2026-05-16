@@ -16,6 +16,10 @@ This document records what is already complete, what is usable now, and what rem
 - best-practice paper workflow documented
 - initial candidate inventory created for best-practice paper extraction
 - arXiv source archives and ar5iv HTML snapshots downloaded for six JHEP-priority candidate papers
+- six initial best-practice paper cards drafted
+- paper-card pattern synthesis drafted
+- evaluator and worker prompts updated from the paper-card synthesis
+- two traceable prompt-testing iterations completed with evaluator and worker subagents
 
 ## Usable now
 
@@ -41,6 +45,7 @@ Supported now:
 ## Not yet populated
 
 - final best-practice paper cards
+- real-manuscript prompt regression examples
 - peer-review pattern cards
 - worked evaluator examples
 - worked worker revision examples

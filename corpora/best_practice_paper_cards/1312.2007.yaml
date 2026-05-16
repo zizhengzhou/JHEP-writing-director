@@ -1,0 +1,37 @@
+title: "The amplituhedron"
+authors:
+  - "Nima Arkani-Hamed"
+  - "Jaroslav Trnka"
+year: 2014
+field: "scattering amplitudes, mathematical physics"
+venue: "JHEP 1410 (2014) 030"
+source_url: "https://arxiv.org/abs/1312.2007"
+local_raw_path: "resources/raw/best_practice_papers/1312.2007/"
+selection_reason: "Influential JHEP paper with strong conceptual organization and signposting, useful with caution because its rhetorical style is broader than the target QC voice."
+abstract_pattern:
+  - "Presents a high-level organizing object and its relation to known structures."
+  - "Uses strong conceptual framing that should be treated as a pattern to evaluate, not imitate wholesale."
+introduction_logic:
+  - "Builds motivation around a unifying structure before moving into technical development."
+  - "Uses narrative sequencing to orient the reader through an unfamiliar construction."
+equation_introduction_pattern:
+  - "Formal definitions are connected to conceptual roles in the overall construction."
+  - "Notation-heavy sections need clear signposting to keep the reader oriented."
+figure_table_discussion_pattern:
+  - "Geometric or visual intuition supports the conceptual architecture where available."
+claim_qualification_pattern:
+  - "Claims can be rhetorically strong; extraction should preserve signposting but not normalize overstatement."
+assumptions_and_validity_pattern:
+  - "Technical setting and object definitions must remain visible before broad interpretation."
+conclusion_pattern:
+  - "Emphasizes conceptual synthesis and future directions; QC should guard against importing future-looking claims into established results."
+useful_writing_practices:
+  - "Evaluator should check whether a central organizing concept is defined before it carries claims."
+  - "Worker may add local orientation only when the existing text contains the concept's definition and role."
+things_not_to_imitate:
+  - "Do not imitate promotional novelty language."
+  - "Do not convert suggestive conceptual framing into established proof."
+relevance_to_evaluator:
+  - "Useful for diagnosing unsupported high-level conceptual claims."
+relevance_to_worker:
+  - "Useful for improving signposting around new definitions without strengthening claims."

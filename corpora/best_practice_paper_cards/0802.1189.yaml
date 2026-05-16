@@ -1,0 +1,37 @@
+title: "The anti-k_t jet clustering algorithm"
+authors:
+  - "Matteo Cacciari"
+  - "Gavin P. Salam"
+  - "Gregory Soyez"
+year: 2008
+field: "collider phenomenology, jet algorithms"
+venue: "JHEP 0804 (2008) 063"
+source_url: "https://arxiv.org/abs/0802.1189"
+local_raw_path: "resources/raw/best_practice_papers/0802.1189/"
+selection_reason: "Short, precise methods paper with clear motivation, definition sequencing, comparison to existing methods, and restrained explanation of desirable properties."
+abstract_pattern:
+  - "Introduces the method, states its key property, and identifies why the property matters."
+  - "Keeps claims specific to the algorithmic behavior."
+introduction_logic:
+  - "Starts from a practical limitation, introduces the new definition, then explains comparison criteria."
+  - "Makes the reader understand why the method matters before technical details dominate."
+equation_introduction_pattern:
+  - "Definitions appear close to the motivation and are followed by interpretation."
+  - "Algorithmic statements are connected to physical or practical consequences."
+figure_table_discussion_pattern:
+  - "Figures and comparisons are used to illustrate properties already defined in text."
+claim_qualification_pattern:
+  - "Performance claims are specific and tied to comparison cases."
+assumptions_and_validity_pattern:
+  - "The algorithmic context is explicit; claims do not pretend to solve unrelated analysis problems."
+conclusion_pattern:
+  - "Concise summary of method and practical implications without broad overreach."
+useful_writing_practices:
+  - "For methods papers, Evaluator should require definition, property, comparison object, and implication."
+  - "Worker can improve clarity by aligning each definition with its practical consequence."
+things_not_to_imitate:
+  - "Do not overgeneralize from a method property to all analysis contexts."
+relevance_to_evaluator:
+  - "Strong for checking whether comparison claims name the comparator and criterion."
+relevance_to_worker:
+  - "Strong for revising method descriptions into definition-plus-interpretation form."

@@ -2,6 +2,12 @@ rubric_name: paragraph_logic
 version: 0.1.0
 purpose: Check whether paragraphs carry a clear argumentative function and connect evidence to claims.
 dimensions:
+  - id: claim_order
+    question: Does the paragraph make definitions, assumptions, and claim type visible before interpretation?
+    fail_signals:
+      - interpretation appears before definition or scope
+      - assumption enters after it is already used
+      - speculative sentence is mixed with established result
   - id: topic_function
     question: Is the paragraph's role clear?
     fail_signals:

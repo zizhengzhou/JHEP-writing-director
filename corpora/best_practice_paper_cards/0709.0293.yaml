@@ -1,0 +1,39 @@
+title: "The Effective Field Theory of Inflation"
+authors:
+  - "Clifford Cheung"
+  - "Paolo Creminelli"
+  - "A. Liam Fitzpatrick"
+  - "Jared Kaplan"
+  - "Leonardo Senatore"
+year: 2008
+field: "effective field theory, cosmology, inflation"
+venue: "JHEP 0803 (2008) 014"
+source_url: "https://arxiv.org/abs/0709.0293"
+local_raw_path: "resources/raw/best_practice_papers/0709.0293/"
+selection_reason: "Clear framework-building paper that motivates symmetry logic, operator organization, and observational interpretation without treating the framework as universal."
+abstract_pattern:
+  - "Names the framework, physical setting, and main organizing principle."
+  - "Signals the range of applications without presenting every application as established."
+introduction_logic:
+  - "Begins from why a general framework is needed, then narrows to the symmetry and degree-of-freedom logic."
+  - "Separates motivation, construction, and applications so the reader can track claim type."
+equation_introduction_pattern:
+  - "Operators and terms are introduced with their symmetry role and physical interpretation."
+  - "Technical definitions are tied to power counting and observables."
+figure_table_discussion_pattern:
+  - "The central argument is text/equation driven; any examples serve the framework rather than replacing derivation."
+claim_qualification_pattern:
+  - "Framework claims are repeatedly scoped by assumptions about symmetry breaking, degrees of freedom, and energy regime."
+assumptions_and_validity_pattern:
+  - "Validity is presented through regime, degrees of freedom, and operator hierarchy rather than through generic caveats."
+conclusion_pattern:
+  - "Returns to the framework's utility and limitations rather than claiming exhaustive phenomenological coverage."
+useful_writing_practices:
+  - "Evaluator should classify claims by type: framework construction, derived consequence, application, or speculation."
+  - "Worker should preserve operator names, symmetry statements, and regime qualifiers."
+things_not_to_imitate:
+  - "Do not copy broad framework rhetoric into a narrower paper unless the manuscript itself establishes that scope."
+relevance_to_evaluator:
+  - "Strong source for checking whether framework-level claims are supported by stated assumptions and hierarchy."
+relevance_to_worker:
+  - "Strong source for local revisions that connect definitions to physical meaning while preserving scope."

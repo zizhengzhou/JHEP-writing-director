@@ -7,6 +7,19 @@ severity_scale:
   - moderate
   - minor
 dimensions:
+  - id: claim_type
+    question: Is the claim type identified before support is judged?
+    expected_types:
+      - definition
+      - framework_construction
+      - derived_result
+      - comparison
+      - application
+      - speculation_or_outlook
+    fail_signals:
+      - evaluator treats outlook as established result
+      - comparison claim lacks comparator
+      - framework claim lacks scope or assumptions
   - id: support_presence
     question: Is the claim supported by equations, figures, tables, numerical results, citations, or explicit reasoning visible in the manuscript?
     fail_signals:
@@ -34,6 +47,7 @@ output_requirements:
   must_report:
     - location
     - claim_text_or_summary
+    - claim_type
     - gap_type
     - why_gap_matters
     - minimum_missing_support

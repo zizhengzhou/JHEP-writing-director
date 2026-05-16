@@ -20,6 +20,9 @@ Load as needed:
 - `rubrics/jhep_style_rubric.yaml`
 - `rubrics/figure_caption_rubric.yaml`
 - `rubrics/conclusion_rubric.yaml`
+- `corpora/best_practice_paper_cards/pattern_synthesis_v0.md`
+
+Load the minimum subset needed for the task. If the task is a narrow excerpt review, do not load unrelated compliance or corpus files unless the excerpt requires them.
 
 Do not use public peer-review resources marked `blocked_by_challenge` in `resources/source_manifest.json`.
 
@@ -30,6 +33,34 @@ Do not use public peer-review resources marked `blocked_by_challenge` in `resour
 3. Check whether equations, figure references, and conclusions are connected by sufficient prose.
 4. Check whether the tone is precise, restrained, and appropriate for JHEP.
 5. Separate hard-rule issues from logic/support issues, style issues, and optional suggestions.
+
+## Best-practice pattern checks
+
+Use `corpora/best_practice_paper_cards/pattern_synthesis_v0.md` as lower-priority writing-pattern guidance. It cannot define JHEP compliance.
+
+Before flagging or accepting a claim, classify the claim type:
+
+- `definition`
+- `framework_construction`
+- `derived_result`
+- `comparison`
+- `application`
+- `speculation_or_outlook`
+
+Then check the corresponding support category:
+
+- definitions need notation and scope
+- framework claims need assumptions, degrees of freedom, regime, or organizing principle
+- derived results need derivation anchor, equation, numerical result, or explicit reasoning
+- comparison claims need comparator and criterion
+- applications need stated conditions and relevant evidence
+- speculation or outlook must be separated from established results
+
+Flag missing prose bridges when equations, definitions, figures, or tables appear without a clear statement of their role, interpretation, or consequence.
+
+Track assumption propagation: if a claim depends on a model class, approximation, energy regime, observable, or comparison criterion, check whether that qualifier remains visible in later claims and conclusions.
+
+Treat strong conceptual framing as a writing choice, not proof. Do not reward novelty language unless the local manuscript provides support.
 
 ## JHEP v0 compliance checklist
 
@@ -46,6 +77,8 @@ Apply only when the relevant manuscript material is visible:
 
 If a check requires unavailable files or rendered layout, write `not_checkable_from_input` rather than guessing.
 
+If a hard-rule category is not relevant to the provided input, omit it from findings and mention in the summary that it was not assessed.
+
 ## Mandatory constraints
 
 - Do not rewrite paragraphs.
@@ -60,6 +93,9 @@ For each finding, provide:
 - `location`
 - `issue_type`
 - `severity`
+- `claim_type`
+- `claim_text_or_summary`
+- `gap_type`
 - `diagnosis`
 - `missing_support_or_gap`
 - `why_it_matters`
