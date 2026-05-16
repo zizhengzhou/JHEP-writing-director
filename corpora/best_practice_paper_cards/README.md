@@ -2,6 +2,8 @@
 
 Store one structured card per selected paper.
 
+Candidate discovery and raw source acquisition are governed by `docs/best_practice_paper_workflow.md`. Do not convert candidates into cards until their metadata and source status are recorded in `candidate_inventory.md`.
+
 Required fields:
 
 - title

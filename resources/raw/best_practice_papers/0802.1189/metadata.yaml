@@ -1,0 +1,19 @@
+﻿arxiv_id: "0802.1189"
+access_date: 2026-05-16
+source_urls:
+  arxiv_source: "https://arxiv.org/e-print/0802.1189"
+  ar5iv_html: "https://ar5iv.labs.arxiv.org/html/0802.1189"
+extraction_use_note: "Raw arXiv/ar5iv material retained only for local best-practice writing-pattern research. Extract only short, paraphrased structural paper cards; do not store long excerpts elsewhere."
+downloads:
+  - kind: arxiv_source_archive
+    url: "https://arxiv.org/e-print/0802.1189"
+    file: "source"
+    sha256: a6d2a8f9e8a570cb1723d27ad2aea4418be57f1ba646ca1d1327c9af8861a9bd
+    bytes: 145279
+  - kind: ar5iv_html
+    url: "https://ar5iv.labs.arxiv.org/html/0802.1189"
+    file: "ar5iv.html"
+    sha256: d79abb2797c210fbfc93731b046566d226ca63ac8ba7b93c0145442d2d480f74
+    bytes: 488403
+failures:
+  []

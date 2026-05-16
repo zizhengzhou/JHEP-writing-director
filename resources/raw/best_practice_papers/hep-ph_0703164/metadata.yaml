@@ -1,0 +1,19 @@
+﻿arxiv_id: "hep-ph/0703164"
+access_date: 2026-05-16
+source_urls:
+  arxiv_source: "https://arxiv.org/e-print/hep-ph/0703164"
+  ar5iv_html: "https://ar5iv.labs.arxiv.org/html/hep-ph/0703164"
+extraction_use_note: "Raw arXiv/ar5iv material retained only for local best-practice writing-pattern research. Extract only short, paraphrased structural paper cards; do not store long excerpts elsewhere."
+downloads:
+  - kind: arxiv_source_archive
+    url: "https://arxiv.org/e-print/hep-ph/0703164"
+    file: "source"
+    sha256: 814932f39a9000817a47a912513ce378480df705c354758ed95498a9069ffb7d
+    bytes: 169219
+  - kind: ar5iv_html
+    url: "https://ar5iv.labs.arxiv.org/html/hep-ph/0703164"
+    file: "ar5iv.html"
+    sha256: fa937e3213ecfc7520ef41fab082df39c18b842cdd6601c96abddb7a4a2f36b2
+    bytes: 3748879
+failures:
+  []

@@ -1,0 +1,19 @@
+﻿arxiv_id: "astro-ph/0210603"
+access_date: 2026-05-16
+source_urls:
+  arxiv_source: "https://arxiv.org/e-print/astro-ph/0210603"
+  ar5iv_html: "https://ar5iv.labs.arxiv.org/html/astro-ph/0210603"
+extraction_use_note: "Raw arXiv/ar5iv material retained only for local best-practice writing-pattern research. Extract only short, paraphrased structural paper cards; do not store long excerpts elsewhere."
+downloads:
+  - kind: arxiv_source_archive
+    url: "https://arxiv.org/e-print/astro-ph/0210603"
+    file: "source"
+    sha256: 4df724580114314c9297b992c787a1db5be5aa38a84039c89a62cc36055e1d4c
+    bytes: 34428
+  - kind: ar5iv_html
+    url: "https://ar5iv.labs.arxiv.org/html/astro-ph/0210603"
+    file: "ar5iv.html"
+    sha256: c4ca7dd8c1cb4180272b6dfebedd7833c9e8d976c7ea03d7ff25c3156df66811
+    bytes: 2660999
+failures:
+  []

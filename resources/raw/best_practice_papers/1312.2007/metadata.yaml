@@ -1,0 +1,19 @@
+﻿arxiv_id: "1312.2007"
+access_date: 2026-05-16
+source_urls:
+  arxiv_source: "https://arxiv.org/e-print/1312.2007"
+  ar5iv_html: "https://ar5iv.labs.arxiv.org/html/1312.2007"
+extraction_use_note: "Raw arXiv/ar5iv material retained only for local best-practice writing-pattern research. Extract only short, paraphrased structural paper cards; do not store long excerpts elsewhere."
+downloads:
+  - kind: arxiv_source_archive
+    url: "https://arxiv.org/e-print/1312.2007"
+    file: "source"
+    sha256: 6a87819def9bc8a8c2fc116484cc44f037ae5f2e7917ff2e89fbc59359c0175f
+    bytes: 413697
+  - kind: ar5iv_html
+    url: "https://ar5iv.labs.arxiv.org/html/1312.2007"
+    file: "ar5iv.html"
+    sha256: eeb17971fd41de1d29ed0924e8db6b9a878602f30a80048ead929c5bdc592a2a
+    bytes: 1680803
+failures:
+  []

@@ -13,6 +13,9 @@ This document records what is already complete, what is usable now, and what rem
 - official JHEP source materials downloaded locally
 - extracted text and resource manifest generated
 - installation, contribution, and licensing documents added
+- best-practice paper workflow documented
+- initial candidate inventory created for best-practice paper extraction
+- arXiv source archives and ar5iv HTML snapshots downloaded for six JHEP-priority candidate papers
 
 ## Usable now
 
@@ -37,7 +40,7 @@ Supported now:
 
 ## Not yet populated
 
-- best-practice paper cards
+- final best-practice paper cards
 - peer-review pattern cards
 - worked evaluator examples
 - worked worker revision examples

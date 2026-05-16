@@ -4,11 +4,13 @@ This document records future proposals without expanding the current skill beyon
 
 ## Near-term proposals
 
-1. Add browser-assisted refresh for SciPost public peer-review pages that are currently blocked by anti-bot protection.
-2. Convert the first batch of JHEP-adjacent best-practice papers into structured paper cards.
-3. Convert accessible public review material into structured peer-review pattern cards.
-4. Add example evaluator outputs and worker revision examples for regression testing.
-5. Add a small verifier script that checks role boundaries and meaning preservation.
+1. Review the six downloaded JHEP-priority best-practice candidates.
+2. Convert the first reviewed batch into structured paper cards.
+3. Extract repeated writing patterns from those cards and only then update prompts or rubrics.
+4. Add browser-assisted refresh for SciPost public peer-review pages that are currently blocked by anti-bot protection.
+5. Convert accessible public review material into structured peer-review pattern cards.
+6. Add example evaluator outputs and worker revision examples for regression testing.
+7. Add a small verifier script that checks role boundaries and meaning preservation.
 
 ## Later proposals
 

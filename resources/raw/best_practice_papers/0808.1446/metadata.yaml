@@ -1,0 +1,19 @@
+﻿arxiv_id: "0808.1446"
+access_date: 2026-05-16
+source_urls:
+  arxiv_source: "https://arxiv.org/e-print/0808.1446"
+  ar5iv_html: "https://ar5iv.labs.arxiv.org/html/0808.1446"
+extraction_use_note: "Raw arXiv/ar5iv material retained only for local best-practice writing-pattern research. Extract only short, paraphrased structural paper cards; do not store long excerpts elsewhere."
+downloads:
+  - kind: arxiv_source_archive
+    url: "https://arxiv.org/e-print/0808.1446"
+    file: "source"
+    sha256: 145efeebc5918290a361274cba746be48d7e22cafe1f86c334c8889e58903f3f
+    bytes: 184586
+  - kind: ar5iv_html
+    url: "https://ar5iv.labs.arxiv.org/html/0808.1446"
+    file: "ar5iv.html"
+    sha256: d6fa003f99b35aca7ccc5596fedc6accf0f1253294fa7ec3ca310b99dd280f3e
+    bytes: 6852086
+failures:
+  []
